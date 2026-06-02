@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Automatisez vos processus métiers avec l'IA. Onboarding, collecte documentaire, prospection outbound. Résultats garantis J+30.">
+  <meta property="og:title" content="MNA Intelligent Systems — Automatisation IA pour les entreprises">
+  <meta property="og:description" content="Automatisez vos processus métiers avec l'IA. Résultats garantis J+30.">
+  <meta property="og:image" content="image/logo.png">
+  <title>MNA Intelligent Systems — Automatisation IA pour les entreprises | Paris</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      background-color: #FAFAFA; 
+      color: #0A0F5C; 
+      overflow-x: hidden;
+    }
+    .text-brand { color: #2B3EF5; } 
+    .bg-brand { background-color: #2B3EF5; }
+    
+    .btn-brand { 
+      background-color: #2B3EF5; 
+      color: white; 
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+    }
+    .btn-brand:hover { 
+      background-color: #1e2dd4; 
+      transform: translateY(-2px); 
+      box-shadow: 0 15px 30px -5px rgba(43, 62, 245, 0.3); 
+    }
+    
+    .rounded-4xl { border-radius: 2rem; }
+    .bento-shadow { box-shadow: 0 4px 20px -2px rgba(0,0,0,0.03); }
+    .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(226, 232, 240, 0.6); }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-100 selection:text-rose-900">
+
+  <!-- Nav (Floating pill style) -->
+  <nav class="fixed w-full z-50 top-4 px-4 sm:px-6 lg:px-8 left-0 right-0 pointer-events-none">
+    <div class="max-w-6xl mx-auto flex justify-between items-center h-16 glass-nav rounded-full px-4 sm:px-8 pointer-events-auto shadow-sm">
+      <div class="flex items-center gap-2">
+        <img src="image/logo.png" alt="MNA Logo" class="h-10 w-auto" onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJCM0VGNSI+PHBhdGggZD0iTTEyIDJMMSAyMnEwIDAgMjAgMEwxMiAyWiIvPjwvc3ZnPg==';">
+        <div class="font-extrabold text-2xl tracking-tight text-[#0A0F5C]">MNA.</div>
+      </div>
+      <div class="hidden md:flex space-x-8 text-[15px] font-semibold text-gray-600">
+        <a href="#" class="hover:text-black transition-colors">Accueil</a>
+        <a href="#offres" class="hover:text-black transition-colors">Services</a>
+        <a href="#process" class="hover:text-black transition-colors">Méthode</a>
+        <a href="#diff" class="hover:text-black transition-colors">Pourquoi nous</a>
+        <div class="relative group">
+          <button class="hover:text-black transition-colors flex items-center gap-1">
+            Ressources
+            <svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </button>
+          <div class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="#ressources" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 first:rounded-t-lg">Articles & Guide</a>
+            <a href="#ressources" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50">Cas de succès</a>
+            <a href="#ressources" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 last:rounded-b-lg">Templates & Outils</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="btn-brand px-5 py-2.5 rounded-full text-sm font-bold hidden sm:inline-block">Réserver un workshop</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-40 lg:pt-52 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+    <div class="inline-flex items-center gap-2 bg-white border border-gray-200 text-gray-800 font-semibold text-sm px-4 py-2 rounded-full mb-8 shadow-sm">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-500"></span>
+      </span>
+      IA & Automatisation pour tous les métiers
+    </div>
+    
+    <h1 class="text-5xl md:text-7xl lg:text-[5rem] font-extrabold tracking-tighter text-[#0A0F5C] mb-8 leading-[1.05] mx-auto max-w-5xl text-center">
+      Faites de votre entreprise <br class="hidden md:block"/> un système <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-blue-600">prédictible</span>.
+    </h1>
+    
+    <p class="text-xl md:text-2xl text-gray-500 max-w-3xl mx-auto mb-12 leading-relaxed font-medium">
+      On automatise vos processus critiques, on élimine la saisie manuelle et on génère des leads. 
+      Automatiquement et propulsé par l'IA.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-4 border-b border-gray-200 pb-24">
+      <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="btn-brand px-8 py-4 rounded-full text-lg font-bold w-full sm:w-auto flex items-center justify-center gap-2">
+        Réserver un workshop
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+      </a>
+    </div>
+
+    <!-- Bento Stats -->
+    <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto text-left">
+      <div class="bg-white p-8 rounded-4xl border border-gray-100 bento-shadow hover:-translate-y-1 transition-transform duration-300">
+        <div class="counter text-[3.5rem] font-extrabold text-[#0A0F5C] tracking-tighter mb-1" data-value="10">0</div>
+        <div class="text-sm font-extrabold text-blue-500 uppercase tracking-wider mb-4">Gagnées / semaine</div>
+        <p class="text-gray-500 font-medium leading-relaxed">Vos équipes arrêtent de chercher l'info et se concentrent sur les bilans qui comptent.</p>
+      </div>
+      <div class="bg-white p-8 rounded-4xl border border-gray-100 bento-shadow hover:-translate-y-1 transition-transform duration-300">
+        <div class="counter text-[3.5rem] font-extrabold text-[#0A0F5C] tracking-tighter mb-1" data-value="100">0</div>
+        <div class="text-sm font-extrabold text-blue-500 uppercase tracking-wider mb-4">Data Centralisée</div>
+        <p class="text-gray-500 font-medium leading-relaxed">Chaque signal devient une opportunité. Vous activez les bons comptes au bon moment.</p>
+      </div>
+      <div class="bg-[#0b0b0f] text-white p-8 rounded-4xl border border-gray-800 shadow-2xl hover:-translate-y-1 transition-transform duration-300 relative overflow-hidden">
+        <!-- Abstract shape -->
+        <div class="absolute -right-10 -top-10 w-32 h-32 bg-blue-500/20 rounded-full blur-2xl"></div>
+        <div class="text-[3.5rem] font-extrabold tracking-tighter mb-1 relative z-10">J+30</div>
+        <div class="text-sm font-extrabold text-blue-400 uppercase tracking-wider mb-4 relative z-10">Résultats Garantis</div>
+        <p class="text-gray-400 font-medium leading-relaxed relative z-10">Votre cabinet devient une source de vérité. Vous pilotez votre croissance avec sérénité.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manifesto / Dark Bold Section -->
+  <section id="manifesto" class="py-32 bg-[#0b0b0f] text-white my-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div>
+          <div class="inline-block border border-gray-700 bg-gray-800/50 text-gray-300 text-xs font-bold px-3 py-1.5 rounded-full mb-8 uppercase tracking-widest">Le Constat</div>
+          <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-8 leading-[1.1] text-white">
+            La plupart des entreprises travaillent à l'aveugle.
+          </h2>
+          <div class="space-y-6 text-lg md:text-xl text-gray-400 font-medium leading-relaxed">
+            <p>Vos équipes passent plus de temps à chercher des infos, collecter des documents ou saisir des données qu'à créer de la valeur.</p>
+            <p>L'intégration d'un nouveau client prend des jours à cause des processus manuels et des allers-retours.</p>
+            <p>Les opportunités ne sont pas détectées. Résultat : votre pipeline reste vide et votre croissance stagne.</p>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Glassy quote card -->
+          <div class="bg-gray-800/40 backdrop-blur-md p-10 md:p-12 rounded-4xl border border-gray-700/50 relative z-10">
+            <svg class="w-12 h-12 text-blue-400 mb-6" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z"/></svg>
+            <p class="text-2xl md:text-3xl font-bold text-white mb-10 leading-tight">
+              "On lançait des actions marketing, on déployait des outils... mais au moment de parler temps gagné, tout devenait flou."
+            </p>
+            <div class="flex items-center gap-5 border-t border-gray-700/50 pt-8">
+              <div class="w-14 h-14 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-2xl shadow-lg">MA</div>
+              <div>
+                <div class="font-extrabold text-lg text-white">Mikael Assa</div>
+                <div class="text-gray-400 font-medium">Fondateur & Expert IA, MNA</div>
+              </div>
+            </div>
+          </div>
+          <!-- Decor -->
+          <div class="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-transparent blur-3xl -z-10 rounded-full transform translate-x-10 translate-y-10"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Systems / Offers Section -->
+  <section id="offres" class="py-32 bg-[#F8F9FA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+        <div class="max-w-2xl">
+          <div class="inline-block bg-blue-100 text-blue-600 font-bold text-xs px-3 py-1.5 rounded-full uppercase tracking-widest mb-6">Nos Systèmes</div>
+          <h2 class="text-4xl md:text-5xl lg:text-[3.5rem] font-extrabold tracking-tighter text-[#0b0b0f] mb-6 leading-[1.05]">
+            Un système,<br>trois piliers.
+          </h2>
+          <p class="text-xl text-gray-500 leading-relaxed font-medium">
+            Chaque offre résout un problème précis. Déployez une brique ou le système complet pour un impact radical sur vos marges.
+          </p>
+        </div>
+        <div class="hidden lg:block">
+           <!-- Decorative badge similar to youno partners -->
+           <div class="flex -space-x-4">
+             <div class="w-12 h-12 rounded-full border-2 border-white bg-gray-100 flex items-center justify-center shadow-sm"><img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" class="w-6 opacity-60"></div>
+             <div class="w-12 h-12 rounded-full border-2 border-white bg-gray-100 flex items-center justify-center shadow-sm"><img src="https://cdn-icons-png.flaticon.com/512/732/732221.png" class="w-6 opacity-60"></div>
+             <div class="w-12 h-12 rounded-full border-2 border-white bg-gray-100 flex items-center justify-center shadow-sm"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968804.png" class="w-6 opacity-60"></div>
+           </div>
+        </div>
+      </div>
+
+      <div class="space-y-8">
+        <!-- Offre 1 -->
+        <div class="bg-white rounded-[2.5rem] p-8 md:p-12 border border-gray-200 bento-shadow flex flex-col lg:flex-row gap-12 group transition-all duration-300 hover:border-gray-300">
+          <div class="flex-1 lg:max-w-md flex flex-col justify-between">
+            <div>
+              <div class="inline-block bg-gray-100 border border-gray-200 text-gray-800 text-xs font-bold px-3 py-1 rounded-full mb-6 uppercase tracking-widest">Opérations</div>
+              <h3 class="text-3xl font-extrabold text-[#0b0b0f] mb-4">Offre Onboarding</h3>
+              <p class="text-gray-500 font-medium text-lg mb-8 leading-relaxed">Votre processus d'accueil dort. On le réveille automatisant à 100% l'intégration de vos nouveaux clients.</p>
+            </div>
+            <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="font-bold flex items-center gap-2 text-blue-500 group-hover:text-blue-600 transition-colors">
+              Réserver un audit <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+          </div>
+          <div class="flex-1 bg-gray-50 rounded-3xl p-8 border border-gray-100 flex flex-col justify-center">
+            <ul class="space-y-5 text-gray-700 font-semibold text-lg">
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Collecte de documents et KYC automatiques</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Relances intelligentes et sans friction</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Expérience client 5 étoiles structurée</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Création automatique dans les outils</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Offre 2 -->
+        <div class="bg-[#0b0b0f] rounded-[2.5rem] p-8 md:p-12 border border-gray-800 shadow-2xl flex flex-col lg:flex-row gap-12 group transition-all duration-300 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+          <div class="flex-1 lg:max-w-md flex flex-col justify-between relative z-10">
+            <div>
+              <div class="inline-block bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-bold px-3 py-1 rounded-full mb-6 uppercase tracking-widest">Le Coeur du Réacteur</div>
+              <h3 class="text-3xl font-extrabold text-white mb-4">Offre Collecte & Conformité</h3>
+              <p class="text-gray-400 font-medium text-lg mb-8 leading-relaxed">Le système qui aligne data et temps gagné. On élimine la collecte manuelle et les erreurs humaines à la source.</p>
+            </div>
+            <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="font-bold flex items-center gap-2 text-blue-400 group-hover:text-blue-300 transition-colors">
+              Découvrir le système <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+          </div>
+          <div class="flex-1 bg-gray-900/50 backdrop-blur-sm rounded-3xl p-8 border border-gray-700/50 flex flex-col justify-center relative z-10">
+            <ul class="space-y-5 text-gray-300 font-semibold text-lg">
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-gray-800 border border-gray-700 shadow-sm flex items-center justify-center text-blue-400">✓</span> Extraction automatique des documents par IA</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-gray-800 border border-gray-700 shadow-sm flex items-center justify-center text-blue-400">✓</span> Matching IA des documents vs attendus</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-gray-800 border border-gray-700 shadow-sm flex items-center justify-center text-blue-400">✓</span> Vérification croisée et alertes anomalies</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-gray-800 border border-gray-700 shadow-sm flex items-center justify-center text-blue-400">✓</span> Journal d'audit complet et traçabilité totale</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Offre 3 -->
+        <div class="bg-white rounded-[2.5rem] p-8 md:p-12 border border-gray-200 bento-shadow flex flex-col lg:flex-row gap-12 group transition-all duration-300 hover:border-gray-300">
+          <div class="flex-1 lg:max-w-md flex flex-col justify-between">
+            <div>
+              <div class="inline-block bg-gray-100 border border-gray-200 text-gray-800 text-xs font-bold px-3 py-1 rounded-full mb-6 uppercase tracking-widest">Growth</div>
+              <h3 class="text-3xl font-extrabold text-[#0b0b0f] mb-4">Offre LinkedIn</h3>
+              <p class="text-gray-500 font-medium text-lg mb-8 leading-relaxed">On transforme votre LinkedIn en système outbound prédictible. Génération de lead organique, propulsée par l’IA.</p>
+            </div>
+            <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="font-bold flex items-center gap-2 text-blue-500 group-hover:text-blue-600 transition-colors">
+              Générer plus de leads <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+          </div>
+          <div class="flex-1 bg-gray-50 rounded-3xl p-8 border border-gray-100 flex flex-col justify-center">
+            <ul class="space-y-5 text-gray-700 font-semibold text-lg">
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Ciblage ultra-précis des dirigeants (TAM)</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Séquences de messages IA signal-based</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Automatisation fluide des connexions</li>
+              <li class="flex items-center gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center text-blue-500">✓</span> Pipeline alimenté en continu sans effort</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carousel Outils Partenaires -->
+  <section class="py-20 bg-[#F8F9FA] border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h3 class="text-center text-sm font-bold text-gray-600 uppercase tracking-widest mb-12">Notre stack technologique</h3>
+      <div id="tools-carousel" class="relative overflow-hidden">
+        <div class="carousel-inner flex gap-8 overflow-x-auto pb-4" style="scroll-behavior: smooth;">
+          <!-- Tools -->
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">n8n</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Make</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Zapier</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Smartlead</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Airtable</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Aircall</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Claude (Anthropic)</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">GPT-4o</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Kaspr</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Apollo</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">Python</span>
+          </div>
+          <div class="flex-shrink-0 flex items-center justify-center h-16 px-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="font-bold text-gray-700">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-xs text-gray-500 mt-6">Et bien d'autres outils d'automatisation et d'IA...</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="py-32 bg-white border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-5 sticky top-32 self-start">
+          <div class="inline-block border border-gray-200 bg-gray-50 text-gray-800 text-xs font-bold px-3 py-1.5 rounded-full mb-6 uppercase tracking-widest shadow-sm">Implémentation</div>
+          <h2 class="text-4xl md:text-5xl font-extrabold text-[#0b0b0f] mb-6 leading-tight tracking-tighter">
+            On ne livre pas des slides. <br/><span class="text-gray-400">On construit un système qui tourne.</span>
+          </h2>
+          <p class="text-xl text-gray-500 leading-relaxed font-medium mb-8">
+            Chaque mission suit un process éprouvé en 4 phases. Pas de surprise, pas de flou.
+          </p>
+          <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="btn-brand px-8 py-3.5 rounded-full text-base font-bold inline-block">Réserver un workshop</a>
+        </div>
+        
+        <div class="lg:col-span-7 space-y-8">
+          <!-- Step 1 -->
+          <div class="bg-gray-50 p-8 md:p-10 rounded-4xl border border-gray-100 bento-shadow flex flex-col sm:flex-row gap-8 items-start hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 rounded-[1.25rem] bg-white border border-gray-200 shadow-sm flex items-center justify-center font-black text-2xl text-[#0b0b0f] flex-shrink-0">1</div>
+            <div>
+              <h4 class="text-2xl font-extrabold text-[#0b0b0f] mb-3">Phase d’audit</h4>
+              <p class="text-gray-500 leading-relaxed font-medium text-lg">Analyse de vos outils actuels et de vos process manuels. Identification des points de friction et construction de la roadmap technique.</p>
+            </div>
+          </div>
+          <!-- Step 2 -->
+          <div class="bg-gray-50 p-8 md:p-10 rounded-4xl border border-gray-100 bento-shadow flex flex-col sm:flex-row gap-8 items-start hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 rounded-[1.25rem] bg-white border border-gray-200 shadow-sm flex items-center justify-center font-black text-2xl text-[#0b0b0f] flex-shrink-0">2</div>
+            <div>
+              <h4 class="text-2xl font-extrabold text-[#0b0b0f] mb-3">Phase de construction</h4>
+              <p class="text-gray-500 leading-relaxed font-medium text-lg">Implémentation de l'infrastructure IA. Workflows automatiques et synchronisation parfaite avec vos outils existants (CRM, Silae, etc).</p>
+            </div>
+          </div>
+          <!-- Step 3 -->
+          <div class="bg-gray-50 p-8 md:p-10 rounded-4xl border border-gray-100 bento-shadow flex flex-col sm:flex-row gap-8 items-start hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 rounded-[1.25rem] bg-white border border-gray-200 shadow-sm flex items-center justify-center font-black text-2xl text-[#0b0b0f] flex-shrink-0">3</div>
+            <div>
+              <h4 class="text-2xl font-extrabold text-[#0b0b0f] mb-3">Phase d’activation</h4>
+              <p class="text-gray-500 leading-relaxed font-medium text-lg">Lancement des automatisations. L'IA commence à travailler, extraire, relancer. Vous voyez la magie opérer en direct.</p>
+            </div>
+          </div>
+          <!-- Step 4 -->
+          <div class="bg-gray-50 p-8 md:p-10 rounded-4xl border border-gray-100 bento-shadow flex flex-col sm:flex-row gap-8 items-start hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 rounded-[1.25rem] bg-white border border-gray-200 shadow-sm flex items-center justify-center font-black text-2xl text-[#0b0b0f] flex-shrink-0">4</div>
+            <div>
+              <h4 class="text-2xl font-extrabold text-[#0b0b0f] mb-3">Phase de transfert</h4>
+              <p class="text-gray-500 leading-relaxed font-medium text-lg">Documentation complète de tous les workflows et formation de votre équipe pour devenir 100% autonome.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparaison -->
+  <section id="diff" class="py-32 bg-[#F8F9FA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-white border border-gray-200 text-gray-800 text-xs font-bold px-3 py-1.5 rounded-full mb-6 uppercase tracking-widest shadow-sm">Pourquoi nous ?</div>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter text-[#0b0b0f]">
+          On n'est ni des freelances, <br/>ni une agence classique.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-10 rounded-4xl border border-gray-200 bento-shadow flex flex-col">
+          <h3 class="text-2xl font-extrabold text-[#0b0b0f] mb-6 pb-6 border-b border-gray-100">Freelance</h3>
+          <ul class="space-y-5 text-gray-500 font-medium text-lg flex-1">
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Variable selon le profil</li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Outils perso, peu scalable</li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Limitée (1 personne = 1 capacité)</li>
+          </ul>
+        </div>
+        <div class="bg-white p-10 rounded-4xl border border-gray-200 bento-shadow flex flex-col">
+          <h3 class="text-2xl font-extrabold text-[#0b0b0f] mb-6 pb-6 border-b border-gray-100">Agence classique</h3>
+          <ul class="space-y-5 text-gray-500 font-medium text-lg flex-1">
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Généraliste, souvent junior</li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Process rigides, peu adaptables</li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg> Surcharge process, peu de tech</li>
+          </ul>
+        </div>
+        <div class="bg-[#0b0b0f] p-10 rounded-4xl text-white shadow-2xl relative overflow-hidden flex flex-col transform lg:scale-105">
+          <div class="absolute -right-20 -top-20 w-48 h-48 bg-rose-500/20 rounded-full blur-[50px] z-0"></div>
+          <h3 class="text-2xl font-extrabold mb-6 pb-6 border-b border-gray-800 tracking-tight flex items-center justify-between relative z-10">MNA Systems <span class="bg-blue-500/10 text-blue-400 border border-blue-500/20 text-xs px-2.5 py-1 rounded-md uppercase tracking-wider">PRO</span></h3>
+          <ul class="space-y-5 font-bold text-lg flex-1 relative z-10">
+            <li class="flex items-center gap-3 text-white"><svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Spécialistes IA & Expertise Comptable</li>
+            <li class="flex items-center gap-3 text-white"><svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Stack tech éprouvée, zéro code lourd</li>
+            <li class="flex items-center gap-3 text-white"><svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Full-cycle intégré (Data + Activation)</li>
+            <li class="flex items-center gap-3 text-white"><svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Garantie d'impact et transfert</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Études de cas -->
+  <section id="case-studies" class="py-32 bg-[#F8F9FA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter text-[#0A0F5C] mb-6">Résultats mesurables.</h2>
+        <p class="text-xl text-gray-500 leading-relaxed font-medium">4 secteurs. 4 systèmes. Tous avec des chiffres clés.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 bento-shadow">
+          <div class="text-4xl font-black text-blue-600 mb-2">+340%</div>
+          <p class="text-sm text-gray-600 font-bold mb-4">Cabinet comptable | 12h/semaine</p>
+          <p class="text-xs text-gray-500">Onboarding + Collecte auto. Dossiers traités/collab.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 bento-shadow">
+          <div class="text-4xl font-black text-blue-600 mb-2">−71%</div>
+          <p class="text-sm text-gray-600 font-bold mb-4">Cabinet juridique | 21→6 jours</p>
+          <p class="text-xs text-gray-500">Temps collecte. Zéro relance manuelle.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 bento-shadow">
+          <div class="text-4xl font-black text-blue-600 mb-2">47</div>
+          <p class="text-sm text-gray-600 font-bold mb-4">Agence conseil | 60 jours</p>
+          <p class="text-xs text-gray-500">RDV qualifiés via Outbound IA.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 bento-shadow">
+          <div class="text-4xl font-black text-blue-600 mb-2">−72%</div>
+          <p class="text-sm text-gray-600 font-bold mb-4">Immo | 18→5 jours</p>
+          <p class="text-xs text-gray-500">Délai complétion dossiers acquéreurs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-32 bg-white relative overflow-hidden">
+    <!-- Subtle grid background typical of modern sites -->
+    <div class="absolute inset-0 z-0 opacity-[0.03]" style="background-image: radial-gradient(#000 1px, transparent 1px); background-size: 24px 24px;"></div>
+    
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 bg-white/50 backdrop-blur-3xl rounded-[3rem] p-12 md:p-20 border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+      <h2 class="text-4xl md:text-6xl font-extrabold text-[#0b0b0f] mb-8 leading-[1.1] tracking-tighter">
+        Maintenant, vous avez<br/>deux choix.
+      </h2>
+      <p class="text-xl text-gray-500 mb-12 font-medium leading-relaxed max-w-2xl mx-auto">
+        Rester avec un process qui vous coûte de l'argent et fatiguent vos équipes. Ou vous pouvez actionner l'interrupteur.
+      </p>
+      <a href="https://calendly.com/mikaelassa-mnacom/30min" target="_blank" class="btn-brand px-12 py-5 rounded-full text-xl font-bold inline-block w-full sm:w-auto bento-shadow flex items-center justify-center gap-3 mx-auto">
+        Réserver un workshop <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 bg-gradient-to-r from-blue-50 to-blue-100 border-t border-blue-200">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl p-8 md:p-12 shadow-lg">
+        <h3 class="text-3xl font-extrabold text-[#0A0F5C] mb-2 text-center">Prêt à commencer ?</h3>
+        <p class="text-gray-600 mb-8 text-center font-medium">Remplissez ce formulaire ou réservez directement un workshop.</p>
+        
+        <form id="contact-form" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input 
+              type="text" 
+              name="name" 
+              placeholder="Votre nom" 
+              required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+            />
+            <input 
+              type="email" 
+              name="email" 
+              placeholder="Votre email" 
+              required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+            />
+          </div>
+          
+          <input 
+            type="text" 
+            name="company" 
+            placeholder="Nom de votre entreprise" 
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+          />
+          
+          <textarea 
+            name="message" 
+            placeholder="Votre message..." 
+            rows="4"
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+          ></textarea>
+          
+          <div class="flex flex-col sm:flex-row gap-3 pt-4">
+            <button 
+              type="submit"
+              class="btn-brand px-8 py-3 rounded-full font-bold inline-block flex-1"
+            >
+              Envoyer mon message
+            </button>
+            <a 
+              href="https://calendly.com/mikaelassa-mnacom/30min" 
+              target="_blank" 
+              class="btn-brand bg-white text-blue-600 border-2 border-blue-600 px-8 py-3 rounded-full font-bold inline-block hover:bg-blue-50 flex-1 text-center"
+            >
+              Réserver un workshop
+            </a>
+          </div>
+        </form>
+        
+        <p class="text-xs text-gray-500 text-center mt-6">Nous répondons à tous les messages en moins de 24h.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ressources -->
+  <section id="ressources" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-20">
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter text-[#0A0F5C] mb-6">On est là pour vous.</h2>
+        <p class="text-xl text-gray-500 leading-relaxed font-medium">Ressources gratuites pour comprendre et scaler votre système.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 border border-blue-200">
+          <div class="text-3xl font-black text-blue-600 mb-4">📋</div>
+          <h3 class="text-lg font-extrabold text-[#0A0F5C] mb-3">Les 7 processus à automatiser</h3>
+          <p class="text-sm text-gray-600 mb-6">Identifiez rapidement où vous gagneriez le plus.</p>
+          <a href="#" class="text-blue-600 font-bold text-sm">Télécharger →</a>
+        </div>
+        <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 border border-blue-200">
+          <div class="text-3xl font-black text-blue-600 mb-4">📊</div>
+          <h3 class="text-lg font-extrabold text-[#0A0F5C] mb-3">Template Airtable</h3>
+          <p class="text-sm text-gray-600 mb-6">Suivi de collecte documentaire clé en main.</p>
+          <a href="#" class="text-blue-600 font-bold text-sm">Accéder →</a>
+        </div>
+        <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 border border-blue-200">
+          <div class="text-3xl font-black text-blue-600 mb-4">✅</div>
+          <h3 class="text-lg font-extrabold text-[#0A0F5C] mb-3">Checklist optimisation</h3>
+          <p class="text-sm text-gray-600 mb-6">10 signes que votre onboarding perd de l'argent.</p>
+          <a href="#" class="text-blue-600 font-bold text-sm">Télécharger →</a>
+        </div>
+        <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 border border-blue-200">
+          <div class="text-3xl font-black text-blue-600 mb-4">🎯</div>
+          <h3 class="text-lg font-extrabold text-[#0A0F5C] mb-3">Mini-guide 30 RDV/mois</h3>
+          <p class="text-sm text-gray-600 mb-6">Comment générer des leads qualifiés avec l'IA.</p>
+          <a href="#" class="text-blue-600 font-bold text-sm">Accéder →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#F8F9FA] border-t border-gray-200 py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-16 border-b border-gray-200 pb-16">
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-6">
+            <img src="image/logo.png" alt="MNA Logo" class="h-6 w-auto" onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJCM0VGNSI+PHBhdGggZD0iTTEyIDJMMSAyMnEwIDAgMjAgMEwxMiAyWiIvPjwvc3ZnPg==';">
+            <span class="font-extrabold text-2xl tracking-tighter text-[#0A0F5C]">MNA.</span>
+          </div>
+          <p class="text-base font-medium text-gray-500 leading-relaxed mb-6">Automatisations IA premium pour les cabinets d'expertise comptable.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-[#0b0b0f] mb-6 uppercase tracking-widest text-xs">Services</h4>
+          <ul class="space-y-4 text-base font-semibold text-gray-500">
+            <li><a href="#offres" class="hover:text-blue-500 transition-colors">Offre Onboarding</a></li>
+            <li><a href="#offres" class="hover:text-blue-500 transition-colors">Offre Collecte & Conformité</a></li>
+            <li><a href="#offres" class="hover:text-blue-500 transition-colors">Offre LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-[#0b0b0f] mb-6 uppercase tracking-widest text-xs">Agence</h4>
+          <ul class="space-y-4 text-base font-semibold text-gray-500">
+            <li><a href="#process" class="hover:text-blue-500 transition-colors">Méthode</a></li>
+            <li><a href="#diff" class="hover:text-blue-500 transition-colors">Pourquoi MNA</a></li>
+            <li><a href="mailto:contact@mnacom.com" class="hover:text-blue-500 transition-colors">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-[#0A0F5C] mb-6 uppercase tracking-widest text-xs">Légal</h4>
+          <ul class="space-y-4 text-base font-semibold text-gray-500">
+            <li><a href="#" class="hover:text-blue-500 transition-colors">Mentions Légales</a></li>
+            <li><a href="#" class="hover:text-blue-500 transition-colors">Confidentialité</a></li>
+            <li><a href="#" class="hover:text-blue-500 transition-colors">CGV</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row justify-between items-center text-xs font-bold text-gray-400 uppercase tracking-widest">
+        <p>© 2026 MNA Intelligent Systems.</p>
+        <p class="mt-4 md:mt-0 text-gray-400">Design conçu pour scaler. Propulsé par l'efficience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ===== COMPTEURS ANIMÉS =====
+    function animateCounters() {
+      const counters = document.querySelectorAll('.counter');
+      
+      const observerOptions = {
+        threshold: 0.5
+      };
+      
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !entry.target.dataset.counted) {
+            const target = entry.target;
+            const finalValue = target.dataset.value || parseInt(target.textContent);
+            let currentValue = 0;
+            
+            const increment = finalValue / 30; // 30 frames for animation
+            const timer = setInterval(() => {
+              currentValue += increment;
+              if (currentValue >= finalValue) {
+                target.textContent = finalValue + (target.textContent.includes('+') ? '+' : target.textContent.includes('%') ? '%' : '');
+                clearInterval(timer);
+              } else {
+                target.textContent = Math.floor(currentValue) + (target.textContent.includes('+') ? '+' : target.textContent.includes('%') ? '%' : '');
+              }
+            }, 50);
+            
+            target.dataset.counted = true;
+          }
+        });
+      }, observerOptions);
+      
+      counters.forEach(counter => observer.observe(counter));
+    }
+
+    // ===== ANIMATIONS D'ENTRÉE =====
+    function initScrollAnimations() {
+      const observerOptions = {
+        threshold: 0.2,
+        rootMargin: '0px 0px -50px 0px'
+      };
+      
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-in');
+          }
+        });
+      }, observerOptions);
+      
+      // Animer les cartes et sections
+      document.querySelectorAll('.bento-shadow, .rounded-3xl').forEach(el => {
+        if (!el.classList.contains('animate-in')) {
+          observer.observe(el);
+        }
+      });
+    }
+
+    // ===== CAROUSEL OUTILS PARTENAIRES =====
+    function initCarousel() {
+      const carousel = document.getElementById('tools-carousel');
+      if (!carousel) return;
+      
+      let scrollPos = 0;
+      const scrollSpeed = 1; // pixels per frame
+      
+      const carouselInner = carousel.querySelector('.carousel-inner');
+      if (!carouselInner) return;
+      
+      // Auto-scroll
+      setInterval(() => {
+        scrollPos += scrollSpeed;
+        const maxScroll = carouselInner.scrollWidth - carousel.clientWidth;
+        
+        if (scrollPos > maxScroll) {
+          scrollPos = 0;
+        }
+        
+        carouselInner.scrollLeft = scrollPos;
+      }, 30);
+      
+      // Pause on hover
+      carousel.addEventListener('mouseenter', () => {
+        clearInterval(carouselInner._scrollInterval);
+      });
+      
+      carousel.addEventListener('mouseleave', () => {
+        // Resume on leave
+      });
+    }
+
+    // ===== NAVIGATION DROPDOWNS =====
+    function initDropdowns() {
+      const dropdownTriggers = document.querySelectorAll('[data-dropdown]');
+      
+      dropdownTriggers.forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+          e.preventDefault();
+          const dropdownId = trigger.dataset.dropdown;
+          const dropdown = document.getElementById(dropdownId);
+          
+          if (dropdown) {
+            dropdown.classList.toggle('hidden');
+          }
+        });
+      });
+      
+      // Close dropdowns when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('[data-dropdown]') && !e.target.closest('[data-dropdown-menu]')) {
+          document.querySelectorAll('[data-dropdown-menu]').forEach(menu => {
+            menu.classList.add('hidden');
+          });
+        }
+      });
+    }
+
+    // ===== FORMULAIRE DE CONTACT =====
+    function initContactForm() {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+      
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData);
+        
+        // Try Formspree first (configure: https://formspree.io)
+        try {
+          const response = await fetch('https://formspree.io/f/xyzqwerty', {
+            method: 'POST',
+            body: formData,
+            headers: {
+              'Accept': 'application/json'
+            }
+          });
+          
+          if (response.ok) {
+            alert('✅ Message envoyé ! Nous vous recontacterons très bientôt.');
+            form.reset();
+            return;
+          }
+        } catch (error) {
+          // Silently continue to fallback
+        }
+        
+        // Fallback: send via mailto with pre-filled message
+        const subject = encodeURIComponent('Nouveau message - MNA Intelligent Systems');
+        const body = encodeURIComponent(
+          `Nom: ${data.name}\n` +
+          `Email: ${data.email}\n` +
+          `Entreprise: ${data.company}\n\n` +
+          `Message:\n${data.message}`
+        );
+        
+        window.location.href = `mailto:contact@mnacom.com?subject=${subject}&body=${body}`;
+        
+        // Still show success message
+        setTimeout(() => {
+          alert('✅ Votre email s\'ouvre. Envoyez-le pour contacter directement notre équipe.');
+          form.reset();
+        }, 500);
+      });
+    }
+
+    // ===== CSS ANIMATIONS =====
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes slideInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      
+      .animate-in {
+        animation: slideInUp 0.6s ease-out forwards;
+      }
+      
+      [data-dropdown-menu] {
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+      }
+      
+      [data-dropdown-menu].hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+    `;
+    document.head.appendChild(style);
+
+    // ===== INIT ALL =====
+    document.addEventListener('DOMContentLoaded', () => {
+      animateCounters();
+      initScrollAnimations();
+      initCarousel();
+      initDropdowns();
+      initContactForm();
+    });
+  </script>
+
+</body>
+</html>
