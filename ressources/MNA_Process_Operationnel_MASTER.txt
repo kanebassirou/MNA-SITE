@@ -1,0 +1,1297 @@
+================================================================
+MNA INTELLIGENT SYSTEM
+PROCESS OPÉRATIONNEL COMPLET — DOCUMENT MAÎTRE
+Version 1.0 — Mars 2026
+"Expliqué comme à un enfant, exécuté comme par un expert"
+================================================================
+
+CE DOCUMENT EST CONFIDENTIEL
+Destinataires : Développeur principal, Closers, Opérationnels MNA
+
+================================================================
+TABLE DES MATIÈRES
+================================================================
+
+PARTIE 1 — VUE D'ENSEMBLE : COMMENT MNA FONCTIONNE
+PARTIE 2 — PROBLÈME LINKEDIN ET SOLUTIONS (Analyse complète)
+PARTIE 3 — ACQUISITION DES DONNÉES (100 000+ contacts)
+PARTIE 4 — PROCESS NIVEAU 1 (Mars à Mai 2026)
+   4A — Récupération des leads
+   4B — Enrichissement et vérification
+   4C — Personnalisation et envoi email
+   4D — Conversations LinkedIn
+   4E — Gestion des réponses (où regarder, quoi faire)
+   4F — Process closer (étape par étape)
+   4G — Après la signature
+PARTIE 5 — PROCESS NIVEAU 2 (Dès juin 2026)
+PARTIE 6 — TABLEAU DE BORD KPI (Vue globale)
+PARTIE 7 — EXPLICATION POUR LES CLOSERS (Script prêt à l'emploi)
+PARTIE 8 — ALERTE ET SURVEILLANCE QUOTIDIENNE
+
+================================================================
+PARTIE 1 — VUE D'ENSEMBLE : COMMENT MNA FONCTIONNE
+================================================================
+
+ANALOGIE SIMPLE POUR COMPRENDRE :
+
+Imagine une grande usine de prospection intelligente.
+À l'entrée : des noms de cabinets comptables.
+Au milieu : des robots qui personnalisent et envoient des messages.
+À la sortie : des prospects chauds qui veulent prendre rendez-vous.
+À la fin : un closer qui signe le contrat.
+
+LES 5 GRANDES ÉTAPES (résumé) :
+
+ÉTAPE 1 → ON TROUVE les cabinets comptables (leads)
+ÉTAPE 2 → ON VÉRIFIE leurs emails et on enrichit les données
+ÉTAPE 3 → ON PERSONNALISE le message avec l'IA
+ÉTAPE 4 → ON ENVOIE par email ET par LinkedIn
+ÉTAPE 5 → UN HUMAIN (closer) répond aux intéressés et signe
+
+CHIFFRES CLÉS DU SYSTÈME :
+
+Phase mars-avril   : 200 emails/jour (4 domaines actifs)
+Phase mai-août     : 3 200 emails/jour (64 domaines actifs)
+Phase sept-déc     : 6 200 emails/jour (124 domaines actifs)
+LinkedIn           : 50 messages/jour en parallèle
+Taux réponse email : 3% (scénario normal) = ~186 réponses/jour en septembre
+Taux RDV           : 20% des réponses = ~37 RDV/jour
+Taux signature     : 30% des RDV = ~11 deals/jour
+Deal moyen         : 3 200 €
+CA mensuel objectif: 250 000 € (scénario normal, phase sept+)
+
+================================================================
+PARTIE 2 — PROBLÈME LINKEDIN ET SOLUTIONS
+================================================================
+
+LE PROBLÈME IDENTIFIÉ :
+
+Waalaxy (outil actuellement utilisé) permet d'envoyer :
+  → Une demande de connexion + une note (message 0)
+  → Un premier message après acceptation
+  → Mais PAS de conversation automatisée basée sur la RÉPONSE
+
+Ce qu'on veut faire mais qu'on ne peut pas avec Waalaxy :
+  Connexion → Acceptée → Message 1 → Prospect répond → Réponse auto ciblée → Closer prend la main
+
+Ce dont on a besoin : un outil qui détecte la réponse et envoie un message adapté automatiquement.
+
+────────────────────────────────────────────────────────────────
+OUTIL 1 : HEYREACH (RECOMMANDÉ — PRIORITÉ 1)
+────────────────────────────────────────────────────────────────
+
+Site          : heyreach.io
+Tarif         : 149 $/mois (Pro) — 5 comptes LinkedIn simultanés
+Volume/jour   : 50 actions/compte × 5 comptes = 250 messages/jour total
+Séquences     : Oui — conditionnelles ("Si réponse → message B")
+Webhook n8n   : Oui — natif, facile à configurer
+Rotation      : Oui — répartit automatiquement entre les 5 comptes
+Inbox centralisée : Oui — toutes les conversations dans un seul endroit
+
+CE QUE HEYREACH PEUT FAIRE (et pas Waalaxy) :
+
+  1. Envoyer une demande de connexion
+  2. Dès acceptation → envoyer Message 1 automatiquement
+  3. Si la personne répond → déclencher un webhook vers n8n
+  4. n8n analyse la réponse avec GPT-4o
+  5. n8n envoie la réponse adaptée VIA HeyReach API
+  6. Si signal d'intérêt → notification Slack au closer
+
+SÉQUENCE LINKEDIN COMPLÈTE AVEC HEYREACH :
+
+  JOUR 0    → Envoi demande de connexion + note courte (300 car max)
+              Note type : "Bonjour [Prénom], je m'intéresse aux cabinets
+              comme [Cabinet] qui innovent avec les outils digitaux.
+              Belle connexion !"
+
+  JOUR 2    → (si connexion acceptée) Message 1 automatique
+              (icebreaker personnalisé + question courte)
+
+  JOUR 4    → (si pas de réponse) Message 2 : relance douce
+              "Bonjour [Prénom], j'avais une question rapide..."
+
+  JOUR 7    → (si toujours rien) Message 3 : break-up
+              "Je suppose que ce n'est pas le bon moment.
+              Je reste disponible si le sujet revient."
+
+  SI RÉPONSE À N'IMPORTE QUELLE ÉTAPE :
+              → Webhook déclenché → n8n analyse → closer notifié Slack
+
+CONFIGURATION WEBHOOK HEYREACH → n8n :
+
+  Événement "connection_accepted"
+    → Déclenche : envoi Message 1 personnalisé
+
+  Événement "message_received"
+    → Déclenche : analyse IA de la réponse → réponse automatique OU alerte closer
+
+  Événement "positive_intent_detected"
+    → Déclenche : notification Slack #prospects-chauds immédiate
+
+POURQUOI HEYREACH PLUTÔT QUE WAALAXY :
+  ✅ Séquences conditionnelles (basées sur la réponse)
+  ✅ 5 comptes LinkedIn en rotation = 5x plus de volume
+  ✅ Webhook natif n8n = intégration fluide
+  ✅ Inbox centralisée = 1 seul endroit pour voir toutes les conversations
+  ✅ Détection automatique des réponses
+  ❌ Plus cher (149$ vs ~112€ Waalaxy)
+
+────────────────────────────────────────────────────────────────
+OUTIL 2 : LEMLIST MULTICHANNEL (RECOMMANDÉ — PHASE 2, dès juin)
+────────────────────────────────────────────────────────────────
+
+Site          : lemlist.com
+Tarif         : 99 $/mois (Multichannel)
+Volume/jour   : Selon comptes connectés
+Force         : EMAIL + LINKEDIN en séquence croisée
+
+SÉQUENCE CROSS-CANAL LEMLIST :
+
+  JOUR 1    → Email personnalisé envoyé
+  JOUR 3    → Si pas réponse → Visite profil LinkedIn (signal d'intérêt)
+  JOUR 5    → Si toujours rien → Message LinkedIn
+  JOUR 8    → Si toujours rien → Relance email
+  JOUR 12   → Break-up email
+
+Résultat : le prospect vous voit sur DEUX canaux → taux de réponse x2
+
+────────────────────────────────────────────────────────────────
+OUTIL 3 : LA GROWTH MACHINE (Alternative)
+────────────────────────────────────────────────────────────────
+
+Site          : lagrowthmachine.com
+Tarif         : 100 €/mois (Pro)
+Force         : Multi-canal + IA + inbox centralisée
+Support       : Français (avantage)
+Intégration   : CRM native
+
+────────────────────────────────────────────────────────────────
+OUTIL 4 : DRIPIFY (Budget serré)
+────────────────────────────────────────────────────────────────
+
+Site          : dripify.io
+Tarif         : 59 $/mois (Pro)
+Force         : Séquences + détection réponse + pause automatique
+Limite        : Webhook basique
+
+────────────────────────────────────────────────────────────────
+OUTIL 5 : PHANTOMBUSTER + n8n (Solution custom avancée)
+────────────────────────────────────────────────────────────────
+
+Site          : phantombuster.com
+Tarif         : 128 $/mois (Pro) — 80h exécution, 15 Phantoms
+
+Workflow custom :
+  1. Phantom exporte les conversations LinkedIn en CSV
+  2. n8n récupère le CSV toutes les heures
+  3. GPT-4o analyse chaque nouvelle réponse
+  4. n8n envoie la réponse générée via Phantom "LinkedIn Message Sender"
+  5. Mise à jour Airtable + notification Slack
+
+Plus flexible mais plus complexe à maintenir.
+
+────────────────────────────────────────────────────────────────
+DÉCISION RECOMMANDÉE :
+────────────────────────────────────────────────────────────────
+
+  MARS → MAI 2026   : HeyReach Pro (149$/mois) — remplace Waalaxy
+  JUIN 2026+        : HeyReach + Lemlist Multichannel (248$/mois total)
+
+  Budget LinkedIn automation mis à jour : +37 $/mois vs Waalaxy actuel
+  Volume LinkedIn multiplié par 5 (250 messages/j vs 50 avec Waalaxy)
+
+================================================================
+PARTIE 3 — ACQUISITION DES DONNÉES (100 000 à 200 000 contacts)
+================================================================
+
+BESOIN CALCULÉ :
+
+Avec 124 domaines (phase septembre) :
+  → 6 200 emails/jour
+  → 136 400 emails/mois
+  → Rotation 90 jours minimum = 409 200 contacts minimum
+  → Objectif sécurité = 500 000 contacts (France + francophonie)
+
+LinkedIn seul ne suffit PAS pour atteindre ce volume.
+Voici les 5 sources combinées pour atteindre l'objectif.
+
+────────────────────────────────────────────────────────────────
+SOURCE 1 : ANNUAIRES OFFICIELS GRATUITS
+────────────────────────────────────────────────────────────────
+
+A) Ordre des Experts-Comptables (experts-comptables.fr/annuaire)
+   Volume     : 21 000 cabinets France
+   Coût       : Gratuit
+   Méthode    : Apify scraper → extraction nom, cabinet, ville
+                Dropcontact enrichit les emails depuis nom + domaine
+
+B) Pages Jaunes (pagesjaunes.fr)
+   Volume     : 30 000+ cabinets France
+   Coût       : Gratuit
+   Méthode    : Apify "Pages Jaunes Scraper" par département (95 × "cabinet comptable")
+
+C) Pappers.fr Pro (pappers.fr)
+   Volume     : Tous codes APE 6920Z (activités comptables) = 70 000 entreprises
+   Coût       : 30 €/mois
+   Méthode    : Export CSV → SIREN + nom dirigeant + CA + date création
+                n8n enrichit avec Dropcontact
+
+D) Google Maps Scraping
+   Volume     : 50 000+ points de contact France
+   Coût       : Apify (déjà dans stack)
+   Méthode    : Apify "Google Maps Scraper" — requête "cabinet expertise comptable"
+                × 95 départements français
+                Firecrawl visite chaque site web → récupère email direct
+
+TOTAL SOURCE 1 : 50 000 à 80 000 contacts France qualifiés
+
+────────────────────────────────────────────────────────────────
+SOURCE 2 : LINKEDIN SALES NAVIGATOR
+────────────────────────────────────────────────────────────────
+
+Site          : linkedin.com/sales
+Tarif         : 99 $/mois (Professional)
+Volume France : 40 000 à 60 000 profils (Expert-Comptable, Associé, DG)
+Volume franco : 70 000 à 90 000 profils (France + BE + CH + MA + CA)
+Limite/jour   : 500 profils/jour maximum = 15 000/mois
+
+Filtres à appliquer :
+  - Titre : "Expert-Comptable" OU "Associé cabinet" OU "Dirigeant cabinet"
+  - Secteur : Comptabilité, Services B2B
+  - Taille cabinet : 1-10, 11-50, 51-200
+  - Localisation : France (puis Belgique, Suisse, Maroc)
+
+Extraction : Sales Navigator + Apify "LinkedIn Profile Scraper"
+              → Export CSV → n8n → TABLE 1 Airtable
+              → Dropcontact enrichit l'email professionnel
+
+────────────────────────────────────────────────────────────────
+SOURCE 3 : BASES B2B PAYANTES
+────────────────────────────────────────────────────────────────
+
+A) Apollo.io Pro (RECOMMANDÉ EN PRIORITÉ)
+   Site       : apollo.io
+   Tarif      : 79 $/mois
+   Volume     : 20 000 exports vérifiés/mois — 30 000 à 50 000 profils France
+   Qualité    : Emails vérifiés à la source (meilleur taux délivrabilité)
+   Filtres    : Titre + secteur + pays + taille entreprise
+   Intégration: Export CSV ou connexion Airtable directe
+
+B) Kompass (kompass.com)
+   Tarif      : 300 €/mois (export illimité)
+   Volume     : 70 000 cabinets France avec emails
+   Format     : Export CSV direct — qualité professionnelle
+
+C) Manageo / Societe.com Pro
+   Tarif      : Achat ponctuel 5 000 à 15 000 € pour 50 000 contacts
+   Volume     : Toute la base code APE 6920Z France
+   Format     : CSV — achat unique donc rentabilisé rapidement
+
+D) Hunter.io (déjà dans stack)
+   Usage      : Vérification email individuelle quand adresse inconnue
+   Tarif      : Déjà prévu dans stack
+
+────────────────────────────────────────────────────────────────
+SOURCE 4 : CLAY (dès juin 2026)
+────────────────────────────────────────────────────────────────
+
+Site          : clay.com
+Tarif         : 149 $/mois
+Force         : Agrège 50+ sources de données simultanément
+Taux succès   : 85 à 95% de trouvaille d'email vs 60-70% avec Dropcontact seul
+
+Remplace en juin : Apollo + Dropcontact + Hunter (économie et efficacité)
+Workflow Clay :
+  Liste brute (nom + cabinet + LinkedIn URL) → Clay enrichit tout
+  → Retour Airtable avec email + LinkedIn + téléphone + score qualité
+
+────────────────────────────────────────────────────────────────
+SOURCE 5 : EXPANSION FRANCOPHONE (dès juin-septembre 2026)
+────────────────────────────────────────────────────────────────
+
+Belgique (7 000 cabinets)
+  → Annuaire IEC (iec-iab.be)
+  → Pages Jaunes BE
+  → Apollo filtres Belgique
+
+Suisse (5 000 cabinets)
+  → EXPERTsuisse (expertsuisse.ch)
+  → local.ch scraping
+  → Apollo filtres Suisse
+
+Maroc (15 000 cabinets)
+  → OECMA (oecma.ma)
+  → Pages Jaunes Maroc
+  → Apollo filtres Maroc
+
+Sénégal + Côte d'Ivoire + Cameroun (8 000 cabinets)
+  → ONECCA (onecca-senegal.org)
+  → Chambres de commerce locales
+  → Apollo filtres Afrique francophone
+
+TOTAL FRANCOPHONIE : 35 000 contacts supplémentaires
+
+────────────────────────────────────────────────────────────────
+PLAN D'ACQUISITION EN 4 ÉTAPES
+────────────────────────────────────────────────────────────────
+
+ÉTAPE 1 — Mars à Avril 2026 (Objectif : 40 000 contacts)
+  ✅ Apify Google Maps × 95 départements
+  ✅ Apify Pages Jaunes France
+  ✅ Apollo Pro 20 000 exports
+  ✅ Pappers code APE 6920Z
+  Résultat attendu : 40 000 à 60 000 bruts → 25 000 à 40 000 emails valides
+
+ÉTAPE 2 — Avant Mai 2026 (Objectif : 130 000 contacts)
+  ✅ Kompass 50 000 contacts OU Manageo achat ponctuel
+  ✅ Sales Navigator 500/jour × 60 jours = 30 000 profils → 18 000 emails
+  ✅ Apollo 40 000 sur 2 mois
+  ✅ Ordre EC scraping 21 000 cabinets
+  Résultat attendu : 120 000 à 150 000 contacts qualifiés
+
+ÉTAPE 3 — Avant Septembre 2026 (Objectif : 200 000 contacts)
+  ✅ Belgique 7 000
+  ✅ Suisse 5 000
+  ✅ Maroc 15 000
+  ✅ Apollo filtres pays francophones
+  Résultat attendu : 200 000+ base totale
+
+ÉTAPE 4 — 2027 (Nouvelles verticales)
+  ✅ Apollo filtres secteur : Immobilier, Avocats, RH, Assurance
+  ✅ Annuaires spécifiques chaque nouveau secteur
+  ✅ Tables Airtable séparées par secteur
+
+BUDGET DONNÉES SUPPLÉMENTAIRE (à ajouter au stack actuel) :
+  Apollo Pro          : 79 $/mois
+  Sales Navigator     : 99 $/mois
+  Kompass             : 300 €/mois (optionnel — si budget ok)
+  Pappers Pro         : 30 €/mois
+  ─────────────────────────────────
+  TOTAL AJOUT         : ~510 $/mois (Apify + Firecrawl + Dropcontact déjà inclus)
+
+================================================================
+PARTIE 4 — PROCESS NIVEAU 1 (Mars à Mai 2026)
+================================================================
+
+ARCHITECTURE GÉNÉRALE (vue simplifiée) :
+
+[Sources données] → [Airtable Base] → [Enrichissement n8n]
+       ↓                                        ↓
+[NeverBounce vérif] → [Smartlead email] + [HeyReach LinkedIn]
+       ↓                                        ↓
+[Réponses] → [Slack Notification] → [Closer intervient]
+       ↓
+[Calendly RDV] → [Appel Closing] → [Signature] → [Kevin déploie]
+
+────────────────────────────────────────────────────────────────
+4A — STRUCTURE AIRTABLE (la base de tout)
+────────────────────────────────────────────────────────────────
+
+Airtable est LA BASE CENTRALE. Tout passe par là.
+Pense à Airtable comme à un tableau Excel ultra-intelligent connecté à tous les outils.
+
+TABLE 1 : "Prospects Bruts"
+  Colonnes :
+  - Prénom
+  - Nom
+  - Cabinet (nom de l'entreprise)
+  - Poste (Expert-Comptable, Associé, DG...)
+  - Email (brut, pas encore vérifié)
+  - URL LinkedIn
+  - Site Web cabinet
+  - Source (Apollo / Google Maps / Pages Jaunes / Sales Navigator / Annuaire EC)
+  - Statut Enrichissement (À traiter / En cours / Terminé / Erreur)
+  - Date Ajout
+
+TABLE 2 : "Prospects Qualifiés" (emails vérifiés)
+  Colonnes :
+  - Toutes les colonnes TABLE 1 +
+  - Email Vérifié ✅
+  - Score Qualité (A / B / C)
+  - Statut Contact (À contacter / Contacté / Répondu / RDV / Signé / Perdu)
+  - Date Premier Contact
+  - Canal (Email / LinkedIn / Les deux)
+  - Prochain Contact Possible (Date + 90 jours)
+  - Statut Relance (J+3 / J+7 / J+10 / Break-up / Terminé)
+
+TABLE 3 : "Clients MNA"
+  Colonnes :
+  - Nom Cabinet
+  - Contact Principal
+  - Pack Acheté (Onboarding / TVA / Communication)
+  - Montant Deal (€)
+  - Date Signature
+  - Statut Déploiement (En attente / En cours / Terminé)
+  - Kevin Notifié (Oui/Non)
+  - Date Déploiement
+  - Satisfaction (1 à 5)
+  - Témoignage Vidéo (Oui/Non)
+
+TABLE 4 : "Conversations LinkedIn"
+  Colonnes :
+  - Prospect (lié TABLE 2)
+  - Dernier Message Envoyé
+  - Réponse Reçue
+  - Statut (Connexion envoyée / Connecté / Message 1 envoyé / Répondu / Intéressé / Refus)
+  - Date Dernière Action
+  - Closer Assigné
+
+────────────────────────────────────────────────────────────────
+4B — WORKFLOW ENRICHISSEMENT DES DONNÉES (automatique via n8n)
+────────────────────────────────────────────────────────────────
+
+CHEMIN A — Apollo.io → Airtable
+
+  ÉTAPE 1 : Mikael (ou Kevin) exporte les contacts depuis Apollo
+            (filtres : Expert-Comptable, France, email professionnel)
+            Format : CSV
+
+  ÉTAPE 2 : Upload CSV → TABLE 1 Airtable "Prospects Bruts"
+            (import manuel ou via n8n trigger "nouveau fichier Drive")
+
+  ÉTAPE 3 : n8n détecte les nouvelles lignes dans TABLE 1
+            → Envoi chaque email vers NeverBounce
+            → NeverBounce répond : Valide / Invalide / Risqué
+
+  ÉTAPE 4 : Si Valide → Copie dans TABLE 2 "Prospects Qualifiés"
+            Si Invalide → Statut "Email invalide" dans TABLE 1
+
+  ⏱ Temps total : 2 à 4 heures pour 1 000 contacts
+
+CHEMIN B — LinkedIn Sales Navigator → Airtable
+
+  ÉTAPE 1 : Sales Navigator — recherche filtrée
+            Apify "LinkedIn Profile Scraper" → export CSV
+            (500 profils/jour maximum)
+
+  ÉTAPE 2 : n8n reçoit CSV → parse les données
+            → Pour chaque profil : nom + cabinet + URL LinkedIn → Dropcontact
+            → Dropcontact reconstruit l'email pro (60 à 80% de succès)
+
+  ÉTAPE 3 : Si email trouvé → NeverBounce vérifie
+            Si valide → TABLE 2 "Prospects Qualifiés"
+
+CHEMIN C — Google Maps + Sites Web → Airtable
+
+  ÉTAPE 1 : Apify "Google Maps Scraper" tourne automatiquement chaque semaine
+            Requête : "cabinet expertise comptable [département]"
+            × 95 départements (planifié en n8n, 1 département/heure)
+
+  ÉTAPE 2 : Pour chaque résultat → URL site web récupérée
+            Firecrawl visite chaque site → cherche l'email affiché (contact@, info@...)
+
+  ÉTAPE 3 : n8n collecte → TABLE 1 Airtable
+            → NeverBounce vérifie → TABLE 2 si valide
+
+────────────────────────────────────────────────────────────────
+4C — WORKFLOW PERSONNALISATION ET ENVOI EMAIL (quotidien, 7h00)
+────────────────────────────────────────────────────────────────
+
+Ce workflow tourne CHAQUE JOUR à 7h du matin automatiquement.
+
+NŒUD 1 — Récupération du lot du jour (n8n)
+  → Airtable TABLE 2 : filtre "Statut = À contacter"
+  → Prend X prospects (X = capacité du jour selon domaines actifs)
+  → Filtre anti-doublon : "Date premier contact vide" ET "Prochain contact > aujourd'hui"
+
+NŒUD 2 — Recherche contexte LinkedIn (Apify)
+  → Pour chaque prospect : Apify scrape son profil LinkedIn
+  → Récupère : dernier post publié (texte + date), titre exact, description cabinet
+  → Si dernier post > 30 jours : bascule sur analyse site web (NŒUD 3B)
+
+NŒUD 3A — Génération icebreaker depuis post LinkedIn (GPT-4o)
+  PROMPT :
+  "Tu es un expert en cold email B2B.
+  Le prospect [Prénom] [Nom] est [Titre] chez [Cabinet].
+  Son dernier post LinkedIn dit : [TEXTE POST]
+  Écris 2 phrases maximum qui montrent que tu as lu ce post.
+  Ton : naturel, humain, pas commercial. PAS de flatterie excessive."
+
+NŒUD 3B — Génération icebreaker depuis site web (si pas de post)
+  → Firecrawl scrape le site du cabinet
+  → GPT-4o génère 2 phrases depuis la proposition de valeur du site
+
+NŒUD 4 — Construction de l'email complet (n8n)
+  Structure obligatoire :
+  - OBJET : court, minuscules, ton interne (ex: "question cabinets" / "workflow comptable")
+  - ICEBREAKER : 1 à 2 phrases personnalisées (généré NŒUD 3A ou 3B)
+  - PROBLÈME/SOLUTION : 2 à 4 lignes max — parle du problème du prospect, pas de MNA
+  - MINI-CAS CHIFFRÉ : 1 à 2 phrases avec un chiffre précis
+    (ex: "Chez SFPT, on a réduit les relances de 40%, soit ~6h/semaine récupérées.")
+  - CTA : Une seule question simple
+    (ex: "Est-ce un sujet du moment chez vous ?" OU "Je vous envoie une vidéo de 2 min ?")
+  - LONGUEUR TOTALE : 80 à 140 mots maximum
+
+NŒUD 5 — VALIDATION HUMAINE (OBLIGATOIRE — NE JAMAIS SAUTER)
+  → n8n envoie le brouillon dans Airtable TABLE 2 colonne "Email Brouillon"
+  → Statut passe à "À valider"
+  → Slack notification → canal #emails-a-valider
+  → Mikael ouvre Airtable, lit l'email, coche "Approuvé" ou corrige
+
+  ⚠️ RÈGLE D'OR : Aucun email ne part sans validation humaine.
+  Si une IA envoie sans contrôle = risque de réputation et blacklist.
+
+NŒUD 6 — Envoi via Smartlead (après validation)
+  → Smartlead API reçoit : email destinataire + objet + corps + signature
+  → Smartlead choisit automatiquement quel domaine et quelle adresse expéditeur utiliser
+  → Délai aléatoire entre chaque envoi : 3 à 8 minutes (simule comportement humain)
+  → Maximum 25 emails/adresse/jour respecté automatiquement
+
+NŒUD 7 — Mise à jour Airtable
+  → TABLE 2 : Statut passe à "Contacté"
+  → Date Premier Contact = aujourd'hui
+  → Prochain Contact Possible = aujourd'hui + 90 jours
+  → Programme automatique relances J+3, J+7, J+10
+
+RELANCES AUTOMATIQUES :
+  J+3  → Email relance douce : "Avez-vous eu le temps de regarder ?"
+  J+7  → Email avec valeur ajoutée : article OU nouvelle preuve sociale
+  J+10 → Break-up email : "Je suppose que ce n'est pas le bon moment. Je classe."
+
+────────────────────────────────────────────────────────────────
+4D — WORKFLOW LINKEDIN AVEC HEYREACH (quotidien)
+────────────────────────────────────────────────────────────────
+
+HeyReach tourne EN PARALLÈLE de Smartlead.
+Les mêmes prospects sont contactés par email ET par LinkedIn (quand profil trouvé).
+
+CONFIGURATION HEYREACH :
+
+5 comptes LinkedIn connectés dans HeyReach
+  (5 comptes différents pour la sécurité et le volume)
+  Chaque compte = 50 actions/jour max
+
+Séquence HeyReach configurée :
+
+  ACTION 1 — Connexion + Note (Jour 0)
+  Note (300 caractères max) :
+  "Bonjour [Prénom], je travaille sur des solutions d'automatisation
+  pour les cabinets comme [Cabinet]. J'ai vu votre profil — belle approche.
+  À bientôt peut-être !"
+  (Note : JAMAIS de pitch commercial dans la note de connexion)
+
+  ACTION 2 — Message 1 (Jour 2 après acceptation)
+  → Icebreaker court + question simple
+  → Format : 3 à 5 lignes maximum
+  → PAS de pitch, PAS de lien, PAS de tarif
+
+  ACTION 3 — Message 2 si pas de réponse (Jour 4)
+  → Relance très courte : "Bonjour [Prénom], une question rapide..."
+
+  ACTION 4 — Break-up si toujours rien (Jour 7)
+  → "Je suppose que ce n'est pas le bon moment. Je reste disponible."
+
+WEBHOOK HEYREACH → n8n :
+
+  Quand "connection_accepted" :
+  → n8n reçoit l'info → crée ligne dans TABLE 4 Airtable
+  → Programme Message 1 pour dans 2 jours
+
+  Quand "message_received" (prospect répond) :
+  → n8n reçoit message + identité prospect
+  → GPT-4o analyse : intéressé / questions / refus / neutre
+  → Si intéressé OU questions → Slack #prospects-chauds (notification immédiate)
+  → Si refus → Airtable "Statut = Refus LinkedIn" → stop séquence
+  → Si neutre → réponse automatique simple + continue séquence
+
+OÙ VOIR LES CONVERSATIONS LINKEDIN :
+
+  Outil  : HeyReach
+  URL    : app.heyreach.io
+  Menu   : "Inbox" (en haut à gauche)
+  Vue    : Toutes les conversations de tous les comptes dans une seule inbox
+  Filtre : "Non lus" / "Intéressés" / "À traiter"
+
+  ⚠️ Vérifier HeyReach INBOX chaque matin à 9h
+  ⚠️ Répondre aux messages intéressants manuellement dans les 2h
+
+────────────────────────────────────────────────────────────────
+4E — GESTION DES RÉPONSES (où regarder, quoi faire)
+────────────────────────────────────────────────────────────────
+
+CANAL EMAIL — SMARTLEAD
+
+  Où voir les réponses :
+  Outil  : Smartlead
+  URL    : app.smartlead.ai
+  Menu   : Cliquer sur "Inbox" (menu de gauche)
+  Vue    : Toutes les réponses de toutes les campagnes
+
+  Fonctionnement :
+  → Smartlead classe automatiquement les réponses :
+    - Intéressé (tag vert)
+    - Pas intéressé (tag rouge)
+    - Question (tag jaune)
+    - Désinscription (tag gris)
+
+  Notification automatique :
+  → Quand réponse arrive → Smartlead webhook → n8n → Slack #prospects-chauds
+  → Notification Slack contient :
+    - Prénom + Nom du prospect
+    - Nom du cabinet
+    - Texte de sa réponse (les 200 premiers mots)
+    - Lien direct vers la conversation dans Smartlead
+
+  Délai de traitement : Le closer répond dans les 2h maximum
+
+  Comment répondre dans Smartlead :
+  → Cliquer sur la notification Slack → ouvre directement la conversation
+  → Ou aller dans Smartlead → Inbox → cliquer sur la conversation
+  → Répondre directement dans la boîte Smartlead
+  → La réponse repart depuis le même domaine qui a envoyé le premier email
+
+CANAL LINKEDIN — HEYREACH
+
+  Où voir les réponses :
+  Outil  : HeyReach
+  URL    : app.heyreach.io
+  Menu   : "Inbox"
+  Filtre : Tous les comptes → Vue unifiée
+
+  Notification automatique :
+  → Quand réponse LinkedIn → HeyReach webhook → n8n → Slack #prospects-chauds
+  → Même format de notification que pour l'email
+
+  Comment répondre :
+  → Cliquer sur la notification Slack
+  → Ou aller dans HeyReach → Inbox → trouver la conversation
+  → Répondre manuellement (réponse humaine, pas automatique à ce stade)
+
+────────────────────────────────────────────────────────────────
+4F — PROCESS CLOSER (étape par étape, très précis)
+────────────────────────────────────────────────────────────────
+
+LE CLOSER REÇOIT UNE NOTIFICATION SLACK.
+Voici exactement quoi faire selon le type de réponse.
+
+─── TYPE DE RÉPONSE 1 : "Oui, dites m'en plus" / "Intéressant" / "Comment ça marche ?"
+
+  ÉTAPE 1 — Ne pas pitcher tout de suite
+  Répondre :
+  "Avec plaisir ! Pour qu'on soit précis sur ce qui vous correspond,
+  une question rapide : votre défi principal en ce moment, c'est plutôt
+  1) les relances clients (pièces manquantes, TVA, onboarding) ou
+  2) trouver de nouveaux clients ?"
+
+  ÉTAPE 2 — Quand la personne répond à la question :
+  → Si réponse 1 (relances) → Pack TVA ou Pack Onboarding
+  → Si réponse 2 (clients) → Pack Communication
+  → Envoyer la vidéo Loom correspondante (vidéo 2 minutes par pack)
+
+  ÉTAPE 3 — Proposition RDV (après la vidéo)
+  "Votre retour sur la vidéo ? Si le concept vous parle,
+  je vous propose un échange de 15 min pour chiffrer exactement ce que ça
+  représente pour votre cabinet. [Lien Calendly]"
+
+─── TYPE DE RÉPONSE 2 : "C'est combien ?" / "Quel est le tarif ?"
+
+  NE JAMAIS DONNER LE PRIX PAR EMAIL/LINKEDIN EN PREMIER CONTACT.
+  Répondre :
+  "Ça dépend de la taille du cabinet et du pack choisi —
+  ça va de 2 000 € à 4 000 €. Pour vous donner quelque chose de précis,
+  10 minutes d'échange suffit. Je peux vous envoyer le lien Calendly ?"
+
+─── TYPE DE RÉPONSE 3 : "Pas le temps" / "Pas maintenant"
+
+  Répondre :
+  "Je comprends tout à fait. Pour que ça ne prenne pas de temps,
+  j'ai une vidéo de 2 minutes qui explique le principe.
+  Vous la regardez quand vous voulez. Je vous l'envoie ?"
+  → Si oui → envoyer lien Loom du bon pack
+
+─── TYPE DE RÉPONSE 4 : "Envoyez-moi plus d'infos"
+
+  → Envoyer la vidéo Loom du pack le plus pertinent
+  → J+2 si pas de retour : "Avez-vous eu le temps de regarder ?"
+  → J+5 si toujours rien : proposer le RDV directement
+
+─── TYPE DE RÉPONSE 5 : "Pas intéressé" / "On a déjà quelque chose"
+
+  Répondre :
+  "Aucun problème, je note. Si la situation évolue dans quelques mois,
+  n'hésitez pas à me recontacter. Bonne continuation."
+  → Airtable : Statut "Perdu" + note
+
+QUESTIONNAIRE DE QUALIFICATION (AVANT LE RDV CALENDLY)
+
+Envoyer ces 3 questions AVANT de donner le lien Calendly :
+(Ça prend 2 minutes et qualifie le prospect avant de mobiliser le closer)
+
+  QUESTION 1 : "Combien de nouveaux clients intégrez-vous en moyenne par mois ?"
+  QUESTION 2 : "Combien de clients TVA gérez-vous ?"
+  QUESTION 3 : "Quel logiciel comptable utilisez-vous principalement ?"
+               (Sage / Cegid / Pennylane / Autre)
+
+→ Si score = Bon candidat (5+ clients/mois OU 20+ clients TVA) → envoyer Calendly
+→ Si score = Trop petit → vidéo + nurturing long terme (pas de RDV immédiat)
+
+LIEN CALENDLY — CONFIGURATION
+
+  Durée    : 45 minutes
+  Type     : Appel vidéo (Zoom ou Google Meet)
+  Questions pré-RDV dans Calendly :
+  - Nom du cabinet
+  - Nombre de clients
+  - Problème principal (liste déroulante)
+  Rappels  : J-1 email + 2h avant SMS automatique
+  Après RDV : Email automatique avec récap + prochaine étape
+
+MISE À JOUR AIRTABLE OBLIGATOIRE APRÈS CHAQUE INTERACTION :
+
+  → Statut Contact : Répondu / Qualifié / RDV Planifié / RDV Fait / Signé / Perdu
+  → Note libre : résumé de l'échange
+  → Date RDV (si planifié)
+  → Pack visé (si identifié)
+
+────────────────────────────────────────────────────────────────
+4G — STRUCTURE DE L'APPEL CLOSING (45 minutes)
+────────────────────────────────────────────────────────────────
+
+PHASE 1 — Accueil et cadrage (0 à 5 min)
+  → "Merci d'avoir pris ce temps. Mon objectif aujourd'hui : comprendre
+    exactement où vous en êtes et voir si ce qu'on fait correspond vraiment
+    à votre situation. Si ce n'est pas le cas, je vous le dis franchement."
+  → Valider le contexte : Nom cabinet, taille équipe, nombre clients
+
+PHASE 2 — Diagnostic (5 à 15 min)
+  Questions :
+  - "Aujourd'hui, combien d'heures par semaine votre équipe passe sur les relances ?"
+  - "Quand un nouveau client signe, le dossier est complet en combien de jours ?"
+  - "Quelle est la principale frustration de vos collaborateurs en ce moment ?"
+  - "Vous avez essayé d'automatiser quelque chose jusqu'ici ?"
+  → ÉCOUTER. Prendre des notes. Ne pas pitcher.
+
+PHASE 3 — Démo personnalisée (15 à 30 min)
+  → Partage d'écran
+  → Montrer le dashboard en direct (capture ou démo live)
+  → Montrer un workflow en action (exemple TVA ou Onboarding)
+  → Relier chaque fonctionnalité à UN problème qu'ils ont dit phase 2
+
+PHASE 4 — Chiffrage personnalisé ROI (30 à 40 min)
+  → "Vous m'avez dit 6 heures par semaine de relances.
+    À 35 €/h moyen collaborateur : 6 × 35 × 50 semaines = 10 500 €/an.
+    Le pack TVA coûte [X] €. ROI = [calcul en direct]."
+  → Utiliser les vrais chiffres que le prospect a donnés en phase 2
+
+PHASE 5 — Closing (40 à 45 min)
+  → "Est-ce que vous voyez comment ça s'applique chez vous ?"
+  → "Qu'est-ce qui vous empêcherait de démarrer maintenant ?"
+  → Réponse à l'objection (voir guide objections ci-dessous)
+  → Proposition : "On démarre avec le test 2 semaines.
+    Pas d'engagement, vous voyez le résultat, on signe ensuite."
+
+GUIDE DES OBJECTIONS COURANTES :
+
+  "C'est trop cher"
+  → "Par rapport à quoi ? Vous m'avez dit que ça vous coûte [X]€/an.
+    Le pack coûte [Y]€. Vous êtes rentable en [Z] mois."
+
+  "J'ai besoin d'en parler avec mon associé"
+  → "Bien sûr. Je peux vous préparer un résumé en 1 page avec les chiffres
+    qu'on a calculés ensemble ? Et on planifie un appel avec les deux ?"
+
+  "On n'a pas le temps de mettre en place"
+  → "C'est Kevin qui s'occupe de tout. Vous avez besoin de 2 heures maximum
+    pour la session de configuration. Le reste, c'est nous."
+
+  "Et si ça ne fonctionne pas ?"
+  → "C'est pour ça qu'on fait 2 semaines de test d'abord. Si vous ne voyez
+    pas de résultat, vous ne signez pas. Simple."
+
+────────────────────────────────────────────────────────────────
+4H — APRÈS LA SIGNATURE
+────────────────────────────────────────────────────────────────
+
+AUTOMATIQUE (via n8n) :
+  → Email de bienvenue envoyé dans les 5 minutes
+  → Airtable TABLE 2 → Statut "Signé" → Ligne copiée dans TABLE 3 "Clients MNA"
+  → Slack #clients-nouveaux : notification à Kevin avec détails du deal
+  → Calendly Kevin : invitation session configuration dans les 48h
+
+HUMAIN — Kevin déploie :
+  → Sous 48h : accès créés, configuration lancée
+  → J+3 : Session onboarding avec équipe cabinet (Zoom 1h)
+  → J+7 : Rapport KPI envoyé : premiers résultats, premiers dossiers traités
+  → J+14 : Point qualité et ajustements
+
+DEMANDE TÉMOIGNAGE (J+30) :
+  → Email : "Votre retour nous aide beaucoup. Seriez-vous prêt pour
+    une vidéo de 2 minutes sur votre expérience ?"
+  → Témoignage utilisé dans : emails de prospection, LinkedIn, site web
+
+================================================================
+PARTIE 5 — PROCESS NIVEAU 2 (Dès Juin 2026)
+================================================================
+
+À partir de juin, 4 nouveaux outils s'ajoutent au système.
+Voici comment ils s'intègrent.
+
+OUTIL NOUVEAU 1 : CLAY (149 $/mois — remplace Apollo+Dropcontact+Hunter)
+
+  Qu'est-ce que Clay ?
+  Clay est comme un "enrichisseur universel". Tu lui donnes un nom + un cabinet,
+  il cherche PARTOUT (50+ sources) et revient avec l'email, le LinkedIn,
+  le téléphone, et pleins d'infos.
+
+  Comment ça s'intègre :
+  AVANT (niveau 1) :
+    Apollo → CSV → n8n → Dropcontact → NeverBounce → Airtable
+
+  APRÈS (niveau 2) avec Clay :
+    Liste brute (nom + cabinet) → Clay → Email + LinkedIn + infos → Airtable
+
+  Gain : Taux de trouvaille email passe de 60% à 90%. Économie de temps x3.
+
+  Configuration :
+  → Kevin connecte Clay à Airtable (webhook bidirectionnel)
+  → n8n envoie les nouvelles lignes TABLE 1 → Clay enrichit → retour TABLE 2
+
+OUTIL NOUVEAU 2 : HUBSPOT CRM (90 €/mois — remplace Airtable pour partie commerciale)
+
+  Qu'est-ce que HubSpot ?
+  HubSpot est un CRM professionnel. Les closers vont travailler directement dedans.
+  Il remplace les TABLES 3 et 4 d'Airtable pour tout ce qui est commercial.
+
+  Pipeline HubSpot (6 étapes) :
+  1. Nouveau Lead
+  2. Qualification (questionnaire reçu)
+  3. RDV Planifié
+  4. Démo Faite
+  5. Offre Envoyée
+  6. Signé OU Perdu
+
+  Comment ça s'intègre :
+  → Quand réponse positive dans Smartlead ou HeyReach
+  → n8n crée automatiquement un "Deal" dans HubSpot
+  → Closer voit le deal dans son pipeline HubSpot
+  → Closer met à jour l'étape au fur et à mesure
+
+  Avantage : Le closer ne travaille plus dans Airtable pour le commercial.
+             Il a tout dans HubSpot (historique, notes, relances).
+
+OUTIL NOUVEAU 3 : GONG.IO (100 $/mois — analyse des appels)
+
+  Qu'est-ce que Gong ?
+  Gong enregistre et analyse tous les appels de closing.
+  Après chaque appel, il donne un rapport : qui a parlé le plus,
+  quelles objections ont été soulevées, recommandations pour le prochain appel.
+
+  Rapport hebdo pour Mikael :
+  - Top 3 objections de la semaine
+  - Taux de conversion par closer
+  - Durée moyenne de parole closer vs prospect
+  - Phrases qui convertissent le mieux
+
+  Comment ça s'intègre :
+  → Gong se connecte à Zoom et Google Meet
+  → Enregistrement automatique dès que l'appel démarre
+  → Pas d'action manuelle nécessaire
+
+OUTIL NOUVEAU 4 : INTERCOM (95 €/mois — support clients)
+
+  Qu'est-ce qu'Intercom ?
+  Intercom gère le support des clients MNA après signature.
+  IA répond aux questions fréquentes, escalade à humain si bloqué.
+
+  Questions fréquentes gérées par IA :
+  - "Comment voir mes KPI ?"
+  - "Comment ajouter un nouveau client dans le système ?"
+  - "Le workflow TVA ne s'est pas déclenché ce mois-ci"
+
+  Comment ça s'intègre :
+  → Bouton "Support" dans le dashboard client MNA
+  → Chat en direct ou ticket
+  → Si IA ne peut pas répondre → alerte Slack #support-tickets → Kevin répond
+
+OUTIL NOUVEAU 5 : LEMLIST MULTICHANNEL (99 $/mois)
+
+  Séquence cross-canal dès juin :
+  J1   → Email personnalisé Smartlead
+  J3   → Visite profil LinkedIn automatique (signal de présence)
+  J5   → Message LinkedIn HeyReach
+  J8   → Relance email Smartlead
+  J12  → Break-up email
+
+  Les deux canaux (email + LinkedIn) sont orchestrés par n8n.
+  Si réponse sur un canal → stop automatique sur l'autre canal.
+
+SÉQUENCE NIVEAU 2 COMPLÈTE :
+
+  [Clay enrichit] → [Lemlist lance séquence cross-canal]
+       ↓
+  [Réponse sur email ou LinkedIn]
+       ↓
+  [n8n crée Deal dans HubSpot]
+       ↓
+  [Closer voit dans HubSpot → envoie questionnaire → planifie RDV]
+       ↓
+  [Gong enregistre l'appel et analyse]
+       ↓
+  [Signature → Intercom supporte le client]
+
+================================================================
+PARTIE 6 — TABLEAU DE BORD KPI
+================================================================
+
+PROBLÈME ACTUEL : Les données sont dans 5 outils différents.
+SOLUTION : Un dashboard unifié qui regroupe TOUT.
+
+OÙ VOIR QUOI (guide rapide) :
+
+  SMARTLEAD (app.smartlead.ai)
+  → Campagnes email : menu "Campaigns"
+  → Réponses reçues : menu "Inbox"
+  → Taux ouverture, taux réponse, taux rebond : "Analytics"
+
+  HEYREACH (app.heyreach.io)
+  → Campagnes LinkedIn : menu "Campaigns"
+  → Conversations : menu "Inbox"
+  → Statistiques : "Analytics" (taux connexion, taux réponse)
+
+  AIRTABLE (airtable.com)
+  → Tous les prospects : TABLE 2 "Prospects Qualifiés"
+  → Tous les clients : TABLE 3 "Clients MNA"
+  → Vue Kanban pipeline : cliquer sur "Views" → "Grid" ou "Kanban"
+
+  SLACK (slack.com)
+  → Alertes temps réel : canal #prospects-chauds
+  → Rapport quotidien : canal #kpi-quotidiens
+  → Alertes techniques : canal #alertes-techniques
+  → Nouveaux clients : canal #clients-nouveaux
+
+DASHBOARD KPI UNIFIÉ (à construire par Kevin en priorité)
+
+  Outil recommandé : Page web simple (HTML/React) OU Retool
+  Sources de données : API Smartlead + API HeyReach + API Airtable
+  Mise à jour : Toutes les heures automatiquement via n8n
+  Accès : URL privée protégée par mot de passe
+
+  SECTION 1 — PROSPECTION EMAIL (vert si bon, rouge si problème)
+  ┌─────────────────────────────────────────────────────────┐
+  │ Emails envoyés aujourd'hui    : [X]   Objectif: [Y]     │
+  │ Taux d'ouverture moyen        : [X%]  Objectif: >20%    │
+  │ Taux de réponse moyen         : [X%]  Objectif: >3%     │
+  │ Taux de rebond moyen          : [X%]  Objectif: <3%     │
+  │ Emails envoyés ce mois        : [X]                     │
+  │ Réponses positives ce mois    : [X]                     │
+  └─────────────────────────────────────────────────────────┘
+
+  SECTION 2 — PROSPECTION LINKEDIN
+  ┌─────────────────────────────────────────────────────────┐
+  │ Connexions envoyées aujourd'hui  : [X]                  │
+  │ Taux d'acceptation              : [X%]  Objectif: >25%  │
+  │ Messages envoyés ce mois        : [X]                   │
+  │ Taux de réponse LinkedIn        : [X%]  Objectif: >10%  │
+  │ Réponses positives ce mois      : [X]                   │
+  └─────────────────────────────────────────────────────────┘
+
+  SECTION 3 — PIPELINE COMMERCIAL
+  ┌─────────────────────────────────────────────────────────┐
+  │ Réponses positives en attente   : [X]                   │
+  │ RDV planifiés cette semaine     : [X]                   │
+  │ Appels faits ce mois            : [X]                   │
+  │ Deals signés ce mois            : [X]                   │
+  │ CA généré ce mois               : [X] €                 │
+  └─────────────────────────────────────────────────────────┘
+
+  SECTION 4 — MRR ET CLIENTS
+  ┌─────────────────────────────────────────────────────────┐
+  │ Total clients actifs            : [X]                   │
+  │ MRR actuel                      : [X] €                 │
+  │ Nouveaux clients ce mois        : [X]                   │
+  │ Churns ce mois                  : [X]  Objectif: <3%    │
+  │ Déploiements en cours           : [X]                   │
+  └─────────────────────────────────────────────────────────┘
+
+  SECTION 5 — SANTÉ INFRASTRUCTURE EMAIL
+  ┌─────────────────────────────────────────────────────────┐
+  │ Domaines actifs                 : [X] / 124             │
+  │ Domaines en alerte (rebond>3%)  : [X] — voir liste      │
+  │ Domaines blacklistés            : [X] — URGENT          │
+  │ Capacité email utilisée         : [X%]                  │
+  │ Dernière vérification blacklist : [Date]                │
+  └─────────────────────────────────────────────────────────┘
+
+  SECTION 6 — ALERTES DU JOUR
+  ┌─────────────────────────────────────────────────────────┐
+  │ 🔴 Domaines avec rebond > 3%    : [liste]               │
+  │ 🟡 Réponses en attente >2h      : [nombre]              │
+  │ 🔴 Clients sans connexion J+14  : [liste]               │
+  │ 🟢 Deals signés aujourd'hui     : [X]                   │
+  └─────────────────────────────────────────────────────────┘
+
+CHANNELS SLACK — DESCRIPTION PRÉCISE :
+
+  #prospects-chauds
+  → Reçoit : toute réponse positive (email ou LinkedIn) en temps réel
+  → Format : [PRÉNOM NOM] chez [CABINET] a répondu : "[texte]"
+             → Ouvrir dans Smartlead : [lien direct]
+  → Qui surveille : Le closer TOUJOURS. Réponse dans les 2h max.
+
+  #kpi-quotidiens
+  → Reçoit : rapport automatique tous les matins à 7h
+  → Contient : emails envoyés hier, réponses, deals, MRR, alertes
+  → Qui regarde : Mikael chaque matin
+
+  #alertes-techniques
+  → Reçoit : domaine avec rebond >3%, workflow planté, compte LinkedIn restreint
+  → Qui traite : Kevin dans les 4h
+
+  #clients-nouveaux
+  → Reçoit : notification à chaque signature (nom cabinet, pack, montant)
+  → Qui voit : Kevin + Mikael
+
+  #emails-a-valider
+  → Reçoit : brouillons emails du jour en attente de validation humaine
+  → Qui valide : Mikael chaque matin avant 9h
+
+================================================================
+PARTIE 7 — EXPLICATION POUR LES CLOSERS
+================================================================
+
+"Comment MNA trouve ses prospects et les chauffe avant votre intervention"
+(Version simple — à lire en 5 minutes)
+
+───
+COMMENT ON TROUVE LES PROSPECTS :
+
+On ne fait pas de cold calling aléatoire. On cible uniquement :
+→ Experts-comptables, Associés, Dirigeants de cabinets comptables
+→ France en priorité, puis Belgique, Suisse, Maroc
+
+On utilise 3 sources principales :
+1. Apollo.io : base de données B2B avec emails vérifiés (20 000 exports/mois)
+2. LinkedIn Sales Navigator : profils filtrés par titre et secteur
+3. Annuaires officiels : Ordre des Experts-Comptables, Pages Jaunes, Google Maps
+
+Base actuelle : 50 000 à 130 000 contacts qualifiés
+Objectif 2026 : 200 000+ contacts France + francophonie
+
+───
+COMMENT ON VÉRIFIE LA QUALITÉ :
+
+Avant tout envoi, chaque email passe par NeverBounce.
+NeverBounce vérifie que l'adresse existe vraiment.
+→ Si valide : on envoie
+→ Si invalide : on ne contacte jamais (protège notre réputation)
+
+Taux de rebond maintenu sous 3% grâce à cette vérification.
+Ça veut dire que les emails qu'on envoie arrivent vraiment.
+
+───
+COMMENT ON PERSONNALISE LES MESSAGES :
+
+Pour chaque prospect, l'IA (GPT-4o) analyse :
+→ Son dernier post LinkedIn (ce qu'il a écrit récemment)
+→ Son site web (ce que fait son cabinet)
+
+Puis elle génère un icebreaker unique : 2 phrases qui prouvent
+qu'on a regardé son profil spécifiquement. PAS un message générique.
+
+Exemple d'icebreaker généré :
+"J'ai vu votre post sur l'adoption des outils digitaux en cabinet —
+votre point sur la résistance des équipes était très juste."
+
+Ce niveau de personnalisation = taux de réponse 3 à 5x supérieur
+aux campagnes de masse.
+
+───
+COMMENT ON ENVOIE :
+
+Email : Smartlead envoie depuis 124 domaines différents en rotation.
+(Comme si on avait 124 commerciaux qui envoient des emails personnels)
+LinkedIn : HeyReach gère 5 comptes en parallèle.
+(Connexion → acceptée → message 1 → si réponse → vous êtes notifiés)
+
+Volume en septembre : 6 200 emails/jour + 250 messages LinkedIn/jour
+
+───
+COMMENT LE PROSPECT DEVIENT "CHAUD" :
+
+Il passe par 3 étapes avant d'arriver à vous :
+
+ÉTAPE 1 — Premier contact (email OU LinkedIn)
+  Message ultra-personnalisé, très court, PAS de pitch.
+  But : obtenir une micro-réponse ("Oui, dites m'en plus.")
+
+ÉTAPE 2 — Relances automatiques (si pas de réponse)
+  J+3, J+7, J+10. Chaque relance apporte quelque chose de nouveau.
+  La dernière relance est un break-up email ("Je classe votre dossier").
+  → Souvent, c'est celle qui génère le plus de réponses.
+
+ÉTAPE 3 — Réponse positive détectée
+  L'IA classe la réponse : intéressé / questions / pas le temps.
+  → Vous recevez une notification Slack INSTANTANÉMENT.
+
+───
+CE QUE VOUS RECEVEZ DANS SLACK :
+
+Format de la notification :
+┌────────────────────────────────────────────────────────┐
+│ 🔥 PROSPECT CHAUD — [Prénom Nom]                       │
+│ Cabinet : [Nom Cabinet] — [Ville]                      │
+│ Canal : Email / LinkedIn                               │
+│ Sa réponse : "[texte exact de sa réponse]"             │
+│ → Ouvrir la conversation : [lien direct]               │
+└────────────────────────────────────────────────────────┘
+
+Votre mission : répondre dans les 2 heures maximum.
+Plus vite vous répondez → plus fort est l'impact.
+
+───
+LES CHIFFRES POUR CONTEXTUALISER VOTRE RÔLE :
+
+En phase septembre (6 200 emails/jour) :
+→ 3% réponses = 186 réponses/jour
+→ 20% de ces réponses = RDV qualifiés = 37 RDV/jour
+→ 30% des RDV signent = 11 deals/jour
+→ Deal moyen = 3 200 €
+→ Votre commission (20%) = 640 €/deal
+
+Vous n'avez pas à chercher les leads.
+Vous n'avez pas à faire de cold calling.
+Vous recevez des prospects qui ont DÉJÀ répondu positivement.
+Votre job : qualifier, démontrer, et signer.
+
+───
+TAUX DE CONVERSION ATTENDUS DE VOTRE CÔTÉ :
+
+Réponse positive → RDV qualifié : 20%
+  (Amélioration avec le questionnaire de qualification)
+RDV qualifié → Signature : 30%
+  (Amélioration avec la démo personnalisée et le chiffrage ROI)
+
+Ces taux sont basés sur les premières implémentations.
+Ils augmentent avec la pratique et les témoignages clients.
+
+================================================================
+PARTIE 8 — SURVEILLANCE QUOTIDIENNE (checklist)
+================================================================
+
+CHAQUE MATIN À 9H — MIKAEL OU CLOSER :
+
+□ Slack #kpi-quotidiens : lire le rapport auto (2 minutes)
+□ Slack #prospects-chauds : réponses en attente ? Traiter IMMÉDIATEMENT
+□ Slack #emails-a-valider : valider les emails du jour dans Airtable
+□ Smartlead Inbox : vérifier réponses email non notifiées
+□ HeyReach Inbox : vérifier réponses LinkedIn non notifiées
+
+CHAQUE SEMAINE (lundi) — MIKAEL :
+
+□ Dashboard KPI : tendances de la semaine
+□ Smartlead Analytics : taux ouverture/réponse/rebond par domaine
+□ HeyReach Analytics : taux connexion/réponse LinkedIn
+□ Airtable TABLE 2 : deals en cours, relances prévues
+□ MXToolbox (mxtoolbox.com) : vérification blacklists domaines
+
+ALERTES CRITIQUES — KEVIN INTERVIENT DANS LES 4H :
+
+🔴 Taux de rebond > 3% sur un domaine
+   → Arrêter les envois sur ce domaine
+   → Identifier la cause (emails invalides ?)
+   → Relancer warm-up si nécessaire
+
+🔴 Domaine blacklisté détecté
+   → Arrêt immédiat du domaine concerné
+   → Demande de délisting (MXToolbox → bouton "Request Removal")
+   → Remplacement par domaine de backup
+
+🔴 Compte LinkedIn restreint
+   → Pause immédiate HeyReach sur ce compte
+   → Répartition du volume sur les 4 comptes restants
+   → Analyse de la cause (trop de connexions/jour ?)
+
+🟡 Taux d'ouverture < 20% pendant 3 jours consécutifs
+   → Tester de nouveaux objets d'email
+   → Vérifier que SPF/DKIM/DMARC sont corrects
+
+🟡 Taux de réponse < 1% pendant 1 semaine
+   → Revoir le prompt de génération d'icebreaker
+   → Tester un nouveau mini-cas chiffré
+   → Analyser les profils contactés (mauvais ciblage ?)
+
+================================================================
+RÉCAPITULATIF TOUS LES OUTILS ET ACCÈS
+================================================================
+
+DONNÉES ET ENRICHISSEMENT :
+→ Apollo.io        : app.apollo.io           — Trouver prospects
+→ Pappers Pro      : pappers.fr              — Données légales FR
+→ Sales Navigator  : linkedin.com/sales      — Profils LinkedIn filtrés
+→ Apify            : console.apify.com       — Scraping automatisé
+→ Firecrawl        : firecrawl.dev           — Crawl sites web
+→ Dropcontact      : app.dropcontact.com     — Enrichissement email B2B
+→ NeverBounce      : app.neverbounce.com     — Vérification emails
+→ Clay (juin)      : clay.com                — Enrichissement tout-en-un
+
+BASE ET ORCHESTRATION :
+→ Airtable         : airtable.com            — Base centrale prospects/clients
+→ n8n              : [URL serveur MNA]       — Orchestrateur tous workflows
+→ Make             : make.com                — Formulaires et scoring
+
+ENVOI ET COMMUNICATION :
+→ Smartlead        : app.smartlead.ai        — Envoi emails + Inbox réponses
+→ HeyReach         : app.heyreach.io         — LinkedIn multi-comptes + conversations
+→ Lemlist (juin)   : app.lemlist.com         — Cross-canal email + LinkedIn
+
+COMMERCIAL ET CRM :
+→ Slack            : slack.com               — Notifications temps réel
+→ Calendly         : calendly.com            — Prise de RDV qualifiés
+→ HubSpot (juin)   : app.hubspot.com         — CRM pipeline commercial
+
+CLIENTS ET SUPPORT :
+→ Gong.io (juin)   : app.gong.io             — Analyse appels closing
+→ Intercom (juin)  : app.intercom.com        — Support clients post-signature
+
+SURVEILLANCE :
+→ MXToolbox        : mxtoolbox.com           — Vérification blacklists
+→ Dashboard KPI    : [URL à créer par Kevin] — Vue unifiée tous KPI
+
+================================================================
+PRIORITÉS IMMÉDIATES — KEVIN (SEMAINES 1 ET 2)
+================================================================
+
+SEMAINE 1 — URGENT :
+
+PRIORITÉ 1 — HeyReach Pro
+  → Inscription sur heyreach.io (149 $/mois)
+  → Connexion des 5 comptes LinkedIn
+  → Configuration séquence 4 étapes (Connexion / Message 1 / Relance / Break-up)
+  → Configuration webhook → n8n (connection_accepted + message_received)
+  → Test avec 10 prospects avant mise en production
+
+PRIORITÉ 2 — Apollo Pro
+  → Inscription sur apollo.io (79 $/mois)
+  → Premier export 5 000 contacts (Expert-Comptable, France)
+  → Import CSV → Airtable TABLE 1
+  → Test du workflow enrichissement n8n → NeverBounce → TABLE 2
+
+PRIORITÉ 3 — Dashboard KPI v1
+  → Page web simple (peut être React ou HTML)
+  → 5 sections : Email / LinkedIn / Commercial / Clients / Infrastructure
+  → Sources : API Smartlead + API HeyReach + API Airtable
+  → Mise à jour auto toutes les heures
+  → Accessible sur URL privée
+
+SEMAINE 2 — IMPORTANT :
+
+PRIORITÉ 4 — Workflow enrichissement auto complet
+  → Apify Google Maps × 95 départements (planifié en n8n)
+  → Firecrawl scrape sites → extraction email
+  → Dropcontact sur profils LinkedIn
+  → NeverBounce → Airtable TABLE 2
+
+PRIORITÉ 5 — Workflow alertes Smartlead → Slack
+  → Rebond > 3% sur un domaine → alerte #alertes-techniques
+  → Réponse positive → alerte #prospects-chauds
+  → Rapport KPI quotidien 7h → #kpi-quotidiens
+
+PRIORITÉ 6 — Rapport KPI quotidien automatique
+  → n8n collecte metrics API (Smartlead + HeyReach + Airtable)
+  → Formate en message Slack structuré
+  → Envoie à 7h chaque matin dans #kpi-quotidiens
+
+================================================================
+FIN DU DOCUMENT — VERSION 1.0
+MNA INTELLIGENT SYSTEM — CONFIDENTIEL
+================================================================

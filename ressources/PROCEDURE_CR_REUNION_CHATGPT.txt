@@ -1,0 +1,202 @@
+═══════════════════════════════════════════════════
+PROCÉDURE — COMPTE-RENDU DE RÉUNION EN 90 SECONDES
+Avec ChatGPT. Sans compétence technique.
+Offert par MNA Intelligent System
+═══════════════════════════════════════════════════
+
+Vous sortez d'une réunion client d'1 heure.
+Il faut rédiger le compte-rendu.
+Avec cette procédure : 90 secondes. Pas 30 minutes.
+
+
+───────────────────────────────────────────────────
+POURQUOI CETTE PROCÉDURE CHANGE TOUT
+───────────────────────────────────────────────────
+
+Un compte-rendu de réunion prend en moyenne :
+→ 25 à 40 minutes à rédiger manuellement
+→ 5 à 10 échanges email pour validation
+→ Souvent reporté ou oublié sous la pression
+
+Conséquence : des décisions non tracées,
+des actions perdues, des malentendus avec le client.
+
+Avec ChatGPT et cette procédure :
+→ Rédigé en moins de 2 minutes
+→ Structure claire et professionnelle
+→ Prêt à envoyer après une relecture de 30 secondes
+
+
+───────────────────────────────────────────────────
+LA PROCÉDURE EN 4 ÉTAPES
+───────────────────────────────────────────────────
+
+ÉTAPE 1 — Pendant la réunion : notez l'essentiel
+(2 à 5 minutes)
+
+Pas besoin de rédiger. Juste noter au brouillon :
+→ Qui était présent ?
+→ Quels sujets ont été abordés ?
+→ Quelles décisions ont été prises ?
+→ Qui fait quoi ? Pour quand ?
+
+Format libre. Mots-clés acceptés. Même désordonné.
+
+Exemple de notes brutes acceptables :
+"Dupont + moi + Sophie. Bilan 2024. Résultat OK.
+Dividendes : à étudier. Investissement machine : oui,
+décision Q2. Prochaine RDV mars. Envoyer simulation
+dividendes avant le 15."
+
+
+ÉTAPE 2 — Après la réunion : ouvrez ChatGPT
+(30 secondes)
+
+Allez sur chat.openai.com ou l'application mobile.
+Ouvrez une nouvelle conversation.
+
+
+ÉTAPE 3 — Collez le prompt + vos notes
+(30 secondes)
+
+Copiez ce prompt et collez vos notes à la fin :
+
+---
+"Tu es assistant de direction dans un cabinet
+comptable. Voici mes notes brutes de réunion :
+[COLLEZ VOS NOTES ICI]
+
+Transforme ces notes en compte-rendu professionnel
+structuré avec exactement ces 4 sections :
+1. PARTICIPANTS — liste des personnes présentes
+2. POINTS ABORDÉS — résumé clair des sujets
+3. DÉCISIONS PRISES — liste numérotée
+4. ACTIONS À MENER — tableau avec : Action /
+   Responsable / Délai
+
+Format : sobre, professionnel, pas de formules
+de politesse inutiles. Maximum 1 page."
+---
+
+
+ÉTAPE 4 — Relisez et envoyez
+(30 secondes)
+
+Vérifiez que :
+□ Les participants sont corrects
+□ Les décisions correspondent à ce qui a été dit
+□ Les actions et délais sont exacts
+□ Aucune information confidentielle ne doit être
+  retirée avant envoi au client
+
+Puis envoyez directement au client.
+
+
+───────────────────────────────────────────────────
+EXEMPLE COMPLET
+───────────────────────────────────────────────────
+
+NOTES BRUTES SAISIES :
+"Réunion Dupont SAS. Moi + Martin. Bilan 2024 :
+CA 1.2M, résultat 85K. Dividendes possibles 40K.
+À vérifier impact IS. Machine CNC 180K envisagée
+pour mars. Crédit-bail ou achat ? À simuler.
+Prochain RDV : 15 mars. Martin envoie simulation
+avant le 10."
+
+RÉSULTAT GÉNÉRÉ PAR CHATGPT :
+
+COMPTE-RENDU DE RÉUNION
+Date : [DATE]
+Client : Dupont SAS
+
+1. PARTICIPANTS
+- [Votre nom], Cabinet [NOM]
+- Martin, Cabinet [NOM]
+- [Représentant Dupont SAS]
+
+2. POINTS ABORDÉS
+- Présentation et analyse du bilan 2024 :
+  CA de 1,2M€, résultat net de 85 000€
+- Étude de la possibilité de distribution de dividendes
+- Projet d'acquisition d'une machine CNC (180 000€)
+  et choix du mode de financement
+
+3. DÉCISIONS PRISES
+1. Distribution de dividendes de 40 000€ envisagée,
+   sous réserve de vérification de l'impact IS
+2. Acquisition machine CNC validée en principe pour
+   le T2, financement à arbitrer (crédit-bail ou achat)
+
+4. ACTIONS À MENER
+Action                          │ Responsable │ Délai
+────────────────────────────────┼─────────────┼──────────
+Simulation dividendes + impact IS│ Martin      │ 10 mars
+Simulation crédit-bail vs achat │ Martin      │ 10 mars
+Prochaine réunion de suivi      │ Les deux    │ 15 mars
+
+
+───────────────────────────────────────────────────
+VARIANTE — SI VOUS ENREGISTREZ VOS RÉUNIONS
+───────────────────────────────────────────────────
+
+Si vous utilisez un outil d'enregistrement
+(téléphone, Zoom, Teams), vous pouvez aller
+encore plus vite :
+
+OPTION A — Transcription automatique
+Outils gratuits : Otter.ai, Whisper (OpenAI),
+Notion AI, Teams (transcription intégrée).
+
+1. Enregistrez la réunion
+2. Obtenez la transcription automatique
+3. Collez la transcription dans le prompt
+   (à la place de vos notes brutes)
+4. Ajoutez : "Résume en compte-rendu structuré,
+   ignore les hésitations et répétitions orales"
+
+Résultat : compte-rendu complet en 60 secondes,
+même pour une réunion d'1h30.
+
+IMPORTANT — Règles de confidentialité :
+→ Informez vos clients si vous enregistrez
+→ Ne partagez jamais d'enregistrements bruts
+→ Supprimez les enregistrements après transcription
+→ Ne collez jamais de données sensibles (IBAN,
+  numéros fiscaux, informations personnelles)
+  dans ChatGPT sans vérification RGPD préalable
+
+
+───────────────────────────────────────────────────
+FRÉQUENCE ET HABITUDE À PRENDRE
+───────────────────────────────────────────────────
+
+□ Adoptez cette procédure pour 100% des réunions client
+□ Rédigez le CR dans les 30 minutes qui suivent
+  (les notes sont encore fraîches)
+□ Créez un modèle de prompt sauvegardé sur votre
+  téléphone pour gagner encore du temps
+□ Envoyez systématiquement le CR par email au client :
+  ça trace les décisions et renforce votre image pro
+
+
+═══════════════════════════════════════════════════
+POUR ALLER PLUS LOIN
+
+Cette procédure vous fait gagner 20 à 30 minutes
+par réunion. Pour un cabinet qui fait 3 réunions
+client par semaine, c'est 1h30 à 2h récupérées.
+Par semaine. Toutes les semaines.
+
+Maintenant imaginez cette logique appliquée à
+toutes vos tâches répétitives : relances TVA,
+onboarding, reporting, suivi de dossiers.
+
+C'est exactement ce que nous automatisons
+dans les cabinets avec lesquels nous travaillons.
+
+Pour en savoir plus, répondez à ce message.
+
+MNA Intelligent System
+Intelligence · Innovation · Performance · Fiabilité
+═══════════════════════════════════════════════════

@@ -1,0 +1,184 @@
+═══════════════════════════════════════════════════
+5 PROMPTS CHATGPT POUR CABINET COMPTABLE
+Prêts à copier-coller. Aucune compétence technique.
+Offert par MNA Intelligent System
+═══════════════════════════════════════════════════
+
+Ces 5 formules sont testées et utilisées dans des
+cabinets comptables en France. Copiez le texte entre
+guillemets directement dans ChatGPT. Remplacez les
+éléments entre crochets par vos informations.
+
+
+───────────────────────────────────────────────────
+PROMPT 1 — Rédiger un email de relance difficile
+───────────────────────────────────────────────────
+
+QUAND L'UTILISER :
+Un client ne répond pas depuis plusieurs jours.
+Vous devez relancer sans froisser la relation.
+
+LE PROMPT :
+"Tu es un expert en communication professionnelle
+pour cabinet comptable. Rédige un email de relance
+courtois mais ferme pour le client [NOM DU CLIENT].
+Il nous manque les pièces suivantes : [LISTE DES
+PIÈCES MANQUANTES]. Sans ces pièces, nous ne pouvons
+pas avancer sur [MISSION CONCERNÉE]. Délai souhaité :
+[DATE LIMITE]. Ton : professionnel, bienveillant,
+sans agressivité. Maximum 5 lignes."
+
+RÉSULTAT ATTENDU :
+Un email prêt à envoyer en moins de 30 secondes.
+Ton calibré. Aucune reformulation nécessaire.
+
+EXEMPLE DE RÉSULTAT :
+"Bonjour Monsieur Dupont,
+Je me permets de revenir vers vous concernant votre
+dossier TVA de décembre. Il nous manque encore votre
+relevé bancaire et vos factures fournisseurs. Sans
+ces éléments, nous ne pourrons pas finaliser votre
+déclaration avant le 20 janvier. Pourriez-vous nous
+les transmettre d'ici vendredi ?
+Cordialement."
+
+
+───────────────────────────────────────────────────
+PROMPT 2 — Résumer un bilan en 5 lignes claires
+───────────────────────────────────────────────────
+
+QUAND L'UTILISER :
+Avant une réunion client. Vous avez le bilan sous
+les yeux mais manquez de temps pour préparer un
+résumé simple et compréhensible.
+
+LE PROMPT :
+"Tu es expert-comptable. Voici les chiffres clés
+du bilan de l'entreprise [NOM] pour l'exercice
+[ANNÉE] : [COLLEZ ICI LES CHIFFRES BRUTS : CA,
+RÉSULTAT NET, DETTES, TRÉSORERIE, CAPITAUX PROPRES].
+Résume ces données en 5 lignes maximum, dans un
+langage simple qu'un dirigeant non-comptable peut
+comprendre. Mets en valeur les points positifs et
+les points d'attention."
+
+RÉSULTAT ATTENDU :
+Un résumé clair, sans jargon, que vous pouvez lire
+directement au client en réunion.
+
+ASTUCE :
+Ajoutez "Compare avec l'exercice précédent [DONNÉES N-1]
+et indique les évolutions significatives" pour un
+résumé encore plus utile.
+
+
+───────────────────────────────────────────────────
+PROMPT 3 — Expliquer une décision fiscale à un client
+───────────────────────────────────────────────────
+
+QUAND L'UTILISER :
+Un client ne comprend pas pourquoi il doit payer
+tel impôt, ou pose une question sur un mécanisme
+fiscal complexe.
+
+LE PROMPT :
+"Tu es expert-comptable pédagogue. Explique à un
+dirigeant de PME, sans jargon technique, le mécanisme
+suivant : [DÉCISION OU RÈGLE FISCALE À EXPLIQUER].
+Utilise une analogie simple si possible. Maximum
+4 phrases. Ton : rassurant et clair."
+
+RÉSULTAT ATTENDU :
+Une explication que vous pouvez copier-coller dans
+un email client ou lire au téléphone.
+
+EXEMPLE D'UTILISATION :
+Remplacez [DÉCISION] par :
+- "le calcul des acomptes IS"
+- "la différence entre CA HT et CA TTC"
+- "pourquoi la TVA sur les achats est déductible"
+- "le régime de la franchise en base de TVA"
+
+
+───────────────────────────────────────────────────
+PROMPT 4 — Préparer un compte-rendu de réunion
+───────────────────────────────────────────────────
+
+QUAND L'UTILISER :
+Vous sortez d'une réunion client. Vous avez des
+notes brutes, parfois désordonnées. Il faut rédiger
+un compte-rendu structuré en 5 minutes.
+
+LE PROMPT :
+"Tu es assistant de direction dans un cabinet
+comptable. Voici mes notes brutes de réunion avec
+le client [NOM] du [DATE] : [COLLEZ VOS NOTES BRUTES,
+MÊME DÉSORDONNÉES]. Structure ces informations en
+un compte-rendu professionnel avec : 1) Participants,
+2) Points abordés, 3) Décisions prises, 4) Actions
+à mener avec responsable et délai. Format : court,
+clair, prêt à envoyer au client."
+
+RÉSULTAT ATTENDU :
+Un compte-rendu complet en moins de 90 secondes.
+Structure claire. Décisions et actions bien séparées.
+
+ASTUCE :
+Si vous enregistrez vos réunions, copiez la
+transcription automatique (outil comme Otter.ai
+ou Whisper) et collez-la directement dans ce prompt.
+
+
+───────────────────────────────────────────────────
+PROMPT 5 — Générer une liste de pièces selon le profil client
+───────────────────────────────────────────────────
+
+QUAND L'UTILISER :
+Un nouveau client vient de signer. Vous devez
+envoyer rapidement la liste des pièces à fournir,
+adaptée à sa situation spécifique.
+
+LE PROMPT :
+"Tu es expert-comptable spécialisé en onboarding
+client. Génère une checklist complète des pièces
+à demander à un nouveau client avec le profil
+suivant : Forme juridique : [SAS / SARL / EI /
+MICRO...], Activité : [SECTEUR D'ACTIVITÉ],
+Régime TVA : [MENSUEL / TRIMESTRIEL / FRANCHISE],
+Situation : [CRÉATION / REPRISE / TRANSFERT].
+Format : liste à puces, claire, avec indication
+du format attendu pour chaque pièce (PDF, accès
+en ligne, etc.)."
+
+RÉSULTAT ATTENDU :
+Une checklist personnalisée et complète en 20
+secondes. Adaptée au profil exact du client.
+
+EXEMPLES DE PROFILS À TESTER :
+- "SAS, e-commerce, TVA mensuelle, création"
+- "SARL, BTP, TVA trimestrielle, reprise"
+- "Micro-entreprise, prestation de services,
+  franchise en base TVA, création"
+
+
+═══════════════════════════════════════════════════
+POUR ALLER PLUS LOIN
+
+Ces 5 prompts vous font gagner du temps sur les
+tâches répétitives. Mais ce n'est que le début.
+
+L'étape suivante : automatiser ces actions pour
+qu'elles se déclenchent sans intervention humaine.
+Relances automatiques. Dossiers complets en 7 jours.
+Collaborateurs qui finissent à 17h30.
+
+C'est ce que nous mettons en place dans les cabinets
+avec lesquels nous travaillons.
+
+Si vous voulez en savoir plus :
+→ Répondez à ce message
+→ Ou contactez-nous directement
+
+MNA Intelligent System
+Intelligence · Innovation · Performance · Fiabilité
+═══════════════════════════════════════════════════

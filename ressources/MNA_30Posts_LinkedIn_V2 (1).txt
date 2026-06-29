@@ -1,0 +1,985 @@
+=======================================================
+MNA INTELLIGENT SYSTEM
+30 POSTS LINKEDIN — COURTS, PERCUTANTS, AVEC CADEAUX
+Cabinets comptables · IA · Automatisation
+=======================================================
+Texte pur — Prêt à copier sur Gamma
+Images via Nano Banana (prompts inclus)
+=======================================================
+🎁 = Cadeau gratuit à envoyer en DM
+📊 = Sondage LinkedIn natif
+🔥 = Post terrain / empathie
+Sur 30 posts : 20 avec cadeau, 10 sans cadeau
+=======================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BLOC A — 10 CHALLENGES SIMPLES
+Ressources basiques, rapides à créer (< 30 min pour Kevin)
+Aucun lien avec les packs MNA — outils du quotidien
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+══════════════════════════════════════
+POST 1 🎁 CHALLENGE EXCEL
+Mot-clé : RENTABILITÉ
+Ressource : Fichier Excel — Rentabilité par client
+══════════════════════════════════════
+
+Vous savez combien vous rapporte vraiment chaque client ?
+
+Pas votre estimation.
+Le vrai chiffre. Heures passées vs honoraires facturés.
+
+La plupart des cabinets ne le savent pas.
+Parce que personne ne fait le calcul.
+
+J'ai un fichier Excel qui le fait en 2 minutes.
+Vous entrez les heures et les honoraires.
+Il calcule, classe et colore automatiquement.
+
+Commentez RENTABILITÉ 👇
+Je vous l'envoie gratuitement en DM.
+
+——
+RESSOURCE KEVIN (20 min) :
+Excel avec 3 colonnes : Client / Heures / Honoraires.
+Formule : marge = honoraires - (heures × 35€).
+Tri auto du plus au moins rentable.
+Couleurs : vert si marge > 30%, rouge si < 10%.
+——
+IMAGE NANO BANANA :
+"Bold text on dark navy #0A0E4A. Large white question: 'Votre client le plus rentable... vous le connaissez vraiment ?' Electric blue underline. Small Excel icon bottom right. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 2 🎁 CHALLENGE PROMPTS
+Mot-clé : PROMPTS
+Ressource : 5 prompts ChatGPT pour comptables
+══════════════════════════════════════
+
+ChatGPT peut vous faire gagner 1h par jour.
+Mais 90% des gens ne savent pas comment lui parler.
+
+5 formules exactes pour cabinet comptable :
+
+→ Rédiger un email de relance difficile en 30 sec
+→ Résumer un bilan en 5 lignes claires
+→ Expliquer une décision fiscale à un client
+→ Préparer un compte-rendu de réunion en 1 min
+→ Générer une liste de pièces selon le profil client
+
+Prêts à copier-coller. Aucune compétence technique.
+
+Commentez PROMPTS 👇
+Je vous envoie les 5 formules gratuitement.
+
+——
+RESSOURCE KEVIN (15 min) :
+PDF 1 page avec les 5 prompts rédigés et prêts.
+Exemple pour chaque avec le résultat attendu.
+——
+IMAGE NANO BANANA :
+"5 chat bubbles numbered 1 to 5 on dark navy background. Each bubble has a short use-case label in white. Electric blue icons. Clean messaging aesthetic. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 3 🎁 CHALLENGE EXCEL
+Mot-clé : ÉCHÉANCES
+Ressource : Tableau Excel suivi échéances fiscales
+══════════════════════════════════════
+
+TVA. Acompte IS. Charges sociales. Liasse.
+Tout ça. Pour des dizaines de clients.
+En même temps.
+
+Un oubli = une pénalité.
+Une pénalité = un client mécontent.
+
+J'ai un tableau qui centralise tout.
+Il colore en rouge ce qui est urgent.
+Il s'imprime en une page.
+
+Commentez ÉCHÉANCES 👇
+Je vous l'envoie en 2 minutes.
+
+——
+RESSOURCE KEVIN (25 min) :
+Excel : colonnes Client / Type / Date limite / Statut.
+Mise en forme : rouge < 7 jours, orange < 15 jours, vert > 15 jours.
+Filtre auto par client ou par type.
+——
+IMAGE NANO BANANA :
+"Calendar grid with colored urgency markers. Red dates with alert icons, green with checkmarks. Dark navy background, white grid. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 4 🎁 CHALLENGE EMAILS
+Mot-clé : EMAIL
+Ressource : 3 modèles email de relance (niveaux progressifs)
+══════════════════════════════════════
+
+Vous réécrivez le même email de relance depuis des années.
+
+« Bonjour, je me permets de revenir vers vous... »
+
+Il existe 3 niveaux. Chacun avec un impact différent.
+
+Niveau 1 — Rappel bienveillant (J+3)
+Niveau 2 — Relance précise avec liste (J+7)
+Niveau 3 — Message ferme avec impact (J+14)
+
+3 modèles rédigés. Prêts à copier.
+Variables à remplacer en 30 secondes.
+
+Commentez EMAIL 👇
+Je vous envoie les 3 modèles gratuitement.
+
+——
+RESSOURCE KEVIN (20 min) :
+PDF avec 3 emails complets rédigés.
+Variables entre crochets : [NOM], [PIÈCE], [DATE LIMITE].
+——
+IMAGE NANO BANANA :
+"Three email envelopes in a row. Envelope 1 green (soft), Envelope 2 orange (neutral), Envelope 3 red (firm). Dark navy background, flat icons, bold labels. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 5 🎁 CHALLENGE EXCEL
+Mot-clé : TVA
+Ressource : Feuille Excel calcul TVA automatique
+══════════════════════════════════════
+
+TVA collectée - TVA déductible = TVA due.
+
+Simple en théorie.
+Avec 30 clients et des régimes différents... pas tant que ça.
+
+J'ai une feuille Excel pré-formatée.
+Vous entrez les chiffres bruts.
+Elle calcule tout. Mensuelle et trimestrielle. Un seul fichier.
+
+Commentez TVA 👇
+Je vous l'envoie maintenant.
+
+——
+RESSOURCE KEVIN (20 min) :
+Excel avec 2 onglets : TVA mensuelle / trimestrielle.
+Colonnes : Période / CA HT / TVA collectée / Achats HT / TVA déductible / TVA due.
+Formules auto + comparatif mois précédent.
+——
+IMAGE NANO BANANA :
+"Simple equation visual. Large bold white text: 'TVA collectée - TVA déductible = ?' Highlighted result box in electric blue. Dark navy background. Clean typographic. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 6 🎁 CHALLENGE CHECKLIST
+Mot-clé : CONTRÔLE
+Ressource : Checklist 10 points avant clôture
+══════════════════════════════════════
+
+Vous avez déjà clôturé un dossier...
+Et découvert une erreur 3 jours après ?
+
+Ça arrive. Souvent sous la pression.
+Parce qu'on oublie un point de contrôle.
+
+10 points à vérifier avant chaque clôture.
+5 minutes de lecture.
+80% des erreurs classiques évitées.
+
+Rapprochement bancaire ? TVA déposée ? Charges provisionnées ?
+...et 7 autres que la plupart oublient.
+
+Commentez CONTRÔLE 👇
+Je vous envoie la checklist en PDF. Gratuitement.
+
+——
+RESSOURCE KEVIN (15 min) :
+PDF 1 page. 10 cases à cocher. Design propre. Logo MNA discret.
+——
+IMAGE NANO BANANA :
+"Checklist visual with 10 items. Most checked in green, 2 highlighted orange with warning icons. Dark navy background, white text. Professional design. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 7 🎁 CHALLENGE ASTUCES IA
+Mot-clé : ASTUCES
+Ressource : 5 astuces ChatGPT pour cabinet
+══════════════════════════════════════
+
+5 choses que ChatGPT fait en cabinet.
+Que personne ne vous a montrées.
+
+Pas de code. Pas de budget. Juste des résultats.
+
+→ Analyser un bilan en 30 secondes
+→ Rédiger un email difficile à la place
+→ Transformer des chiffres en présentation claire
+→ Détecter les incohérences dans un relevé
+→ Former un nouveau collaborateur sur une procédure
+
+Chacune avec le prompt exact à copier dans ChatGPT.
+
+Commentez ASTUCES 👇
+Je vous envoie le guide des 5 astuces complètes.
+
+——
+RESSOURCE KEVIN (20 min) :
+PDF 2 pages : 5 astuces avec prompt exact et exemple de résultat.
+——
+IMAGE NANO BANANA :
+"Five numbered lightbulbs on dark navy background. Each bulb labeled with a short use case. Electric blue glowing bulbs, white labels. Clean flat design. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 8 🎁 CHALLENGE MODÈLE
+Mot-clé : MISSION
+Ressource : Modèle lettre de mission + prompt de personnalisation
+══════════════════════════════════════
+
+Combien de temps vous prend une lettre de mission ?
+
+45 minutes ? 1 heure ?
+
+J'ai un modèle Word pré-rempli.
+5 champs à changer. La lettre est prête.
+
+Bonus : un prompt ChatGPT pour la personnaliser en 2 minutes
+selon le profil client. SAS, SARL, micro, professions libérales.
+
+Commentez MISSION 👇
+Je vous envoie le modèle + le prompt gratuitement.
+
+——
+RESSOURCE KEVIN (25 min) :
+Modèle Word avec champs balisés : [NOM] [FORME JUR.] [MISSIONS] [HONORAIRES] [DATE].
+Prompt ChatGPT associé pour personnalisation automatique.
+——
+IMAGE NANO BANANA :
+"Document template mockup with highlighted fill-in fields in electric blue. Dark navy outer frame, white inner document. Bold header 'LETTRE DE MISSION'. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 9 🎁 CHALLENGE EXCEL
+Mot-clé : TRÉSORERIE
+Ressource : Tableau trésorerie 12 mois avec graphique auto
+══════════════════════════════════════
+
+Votre client vous appelle en panique.
+« J'ai un problème de trésorerie. »
+
+Vous regardez ses comptes.
+Tout est éparpillé. Rien n'est lisible.
+
+J'ai un tableau Excel de suivi trésorerie sur 12 mois.
+Entrées. Sorties. Solde. Graphique automatique.
+Vous voyez exactement quand le problème va arriver.
+
+Partageable directement avec votre client.
+Aucune formule à écrire. Tout est prêt.
+
+Commentez TRÉSORERIE 👇
+Je vous l'envoie en 2 minutes.
+
+——
+RESSOURCE KEVIN (25 min) :
+Excel 12 mois : Entrées / Sorties / Solde / Cumul.
+Graphique courbe automatique. Mise en forme rouge si solde < 0.
+——
+IMAGE NANO BANANA :
+"Cash flow curve chart over 12 months. Blue line going up and down with a red zone below zero. Dark navy background, white axes, electric blue curve. Minimal chart style. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 10 🎁 CHALLENGE PROMPT
+Mot-clé : RÉUNION
+Ressource : Procédure compte-rendu de réunion avec ChatGPT
+══════════════════════════════════════
+
+Vous sortez d'une réunion client d'1 heure.
+Il faut rédiger le compte-rendu.
+
+30 minutes si vous êtes rapide.
+
+Avec ChatGPT : 90 secondes.
+
+Vous lui donnez vos notes brutes, même désordonnées.
+Il structure tout. Décisions. Actions. Responsables. Délais.
+
+Commentez RÉUNION 👇
+Je vous envoie la procédure complète + le prompt exact.
+
+——
+RESSOURCE KEVIN (15 min) :
+PDF 1 page. Prompt exact + mode d'emploi. Exemple de résultat.
+——
+IMAGE NANO BANANA :
+"Transformation visual. Left: messy handwritten notes. Arrow. Right: clean structured document. Dark navy background, chaotic white scribbles left, organized blue document right. Square 1080x1080px."
+══════════════════════════════════════
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BLOC B — 6 SONDAGES STRATÉGIQUES
+Chaque sondage nous apprend quelque chose sur le marché
+Les votants reçoivent une ressource adaptée à leur réponse
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+══════════════════════════════════════
+POST 11 📊 SONDAGE
+Ce qu'on apprend : priorité d'automatisation
+Cadeau : guide selon priorité choisie
+══════════════════════════════════════
+
+Question rapide pour les cabinets comptables.
+
+Si vous pouviez automatiser UNE seule chose cette année...
+Ce serait laquelle ?
+
+🔵 Relances TVA
+🟢 Onboarding nouveaux clients
+🟡 Suivi des clôtures
+🔴 Reporting mensuel clients
+
+Votez + commentez votre choix.
+Je vous envoie le guide gratuit qui correspond à votre priorité.
+
+——
+CADEAU selon vote :
+TVA → Workflow relances automatiques
+Onboarding → Workflow onboarding J7
+Clôtures → Checklist clôture + alertes
+Reporting → Template rapport mensuel Excel
+——
+IMAGE NANO BANANA :
+"Four colored option blocks in 2x2 grid. Icon + label per block. Dark navy background, blue/green/yellow/red blocks, white bold labels. Poll card aesthetic. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 12 📊 SONDAGE
+Ce qu'on apprend : niveau d'adoption IA
+Cadeau : ressource adaptée au niveau déclaré
+══════════════════════════════════════
+
+Honnêtement. Où en êtes-vous avec l'IA dans votre cabinet ?
+
+🔵 Rien du tout — tout est encore manuel
+🟢 Quelques outils basiques
+🟡 1 ou 2 processus automatisés
+🔴 On est bien avancés
+
+Pas de jugement. Je cartographie le marché.
+
+Votez + commentez votre situation.
+Je vous envoie une ressource adaptée à votre niveau.
+
+——
+CADEAU selon niveau :
+Niveau 1 → Guide "3 premières étapes" pour démarrer
+Niveau 2 → Liste 5 outils IA gratuits pour cabinet
+Niveau 3 → Checklist optimisation workflows
+Niveau 4 → Invitation échange bonnes pratiques
+——
+IMAGE NANO BANANA :
+"Horizontal progress bar with 4 levels. From grey (manual) to electric blue (automated). Labels below each level. Dark navy background, clean corporate design. Wide 16:9 1200x675px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 13 📊 SONDAGE
+Ce qu'on apprend : freins à l'automatisation
+Cadeau : réponse personnalisée au frein exprimé
+══════════════════════════════════════
+
+Qu'est-ce qui vous freine à automatiser dans votre cabinet ?
+
+🔵 Je ne sais pas par où commencer
+🟢 Je n'ai pas les ressources techniques
+🟡 Je pense que c'est trop cher
+🔴 Je n'ai pas encore confiance en l'IA
+
+Chaque frein a une solution précise.
+Mais je veux d'abord entendre le vôtre.
+
+Votez + commentez.
+Je vous réponds personnellement avec une solution concrète.
+
+——
+CADEAU : Réponse DM personnalisée selon le frein + ressource ciblée.
+——
+IMAGE NANO BANANA :
+"Four barrier/wall icons. Labels: Départ, Technique, Budget, Confiance. Dark navy background, each barrier different color. Simple flat icons. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 14 📊 SONDAGE
+Ce qu'on apprend : tâche la plus chronophage
+Cadeau : astuce ou outil ciblé sur la tâche choisie
+══════════════════════════════════════
+
+Dans votre cabinet, quelle tâche mange le plus de temps ?
+
+🔵 Collecter les pièces clients
+🟢 Saisie et rapprochement
+🟡 Relances et suivi
+🔴 Reporting et comptes-rendus
+
+Votez.
+Je vous envoie une astuce spécifique à votre réponse.
+Directement en DM.
+
+——
+CADEAU selon vote :
+Collecter → Template email collecte + Drive partagé
+Saisie → Prompt ChatGPT saisie automatique
+Relances → 3 modèles email de relance
+Reporting → Excel rapport mensuel automatique
+——
+IMAGE NANO BANANA :
+"Pie chart showing time allocation. Four segments in blue/green/yellow/red. Dark navy background, bold colored segments, white labels. Clean data viz. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 15 📊 SONDAGE
+Ce qu'on apprend : logiciel principal utilisé
+Cadeau : 3 astuces IA compatibles avec le logiciel déclaré
+══════════════════════════════════════
+
+Quel logiciel comptable utilisez-vous principalement ?
+
+🔵 Pennylane
+🟢 Sage
+🟡 Cegid
+🔴 Autre (précisez en commentaire)
+
+Je demande parce que les automatisations ne sont pas les mêmes
+selon votre outil.
+
+Votez + commentez si c'est un autre logiciel.
+Je vous envoie les 3 meilleures astuces IA pour votre logiciel.
+
+——
+CADEAU : Mini-guide 3 astuces / intégrations IA selon outil déclaré.
+——
+IMAGE NANO BANANA :
+"Four software placeholder blocks in 2x2 grid. Labels: Pennylane, Sage, Cegid, Autre. Dark navy background, clean boxes with subtle blue borders. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 16 📊 SONDAGE
+Ce qu'on apprend : format de ressource préféré
+Cadeau : prochaine ressource dans le format le plus demandé
+══════════════════════════════════════
+
+Si je vous offre une ressource sur l'IA en cabinet...
+Quel format vous convient le mieux ?
+
+🔵 PDF à lire à mon rythme
+🟢 Fichier Excel prêt à l'emploi
+🟡 Vidéo tutorielle de 5 minutes
+🔴 Checklist imprimable
+
+Votez.
+Je prépare la prochaine ressource dans le format gagnant.
+
+Résultats vendredi.
+
+——
+IMAGE NANO BANANA :
+"Four format icons in grid: PDF (red), Excel (green), Video play button (blue), Checklist (orange). Dark navy background, flat icons, white labels. Square 1080x1080px."
+══════════════════════════════════════
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BLOC C — 7 POSTS TERRAIN COURTS ET PERCUTANTS
+Posts sans cadeau — engagement pur — maximum 12 lignes
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+══════════════════════════════════════
+POST 17 🔥 TERRAIN
+══════════════════════════════════════
+
+Lundi matin. Cabinet comptable.
+
+8h30 — 12 emails à relancer.
+10h00 — Réunion associés sur les retards.
+14h00 — Un client disparu depuis 10 jours répond enfin. Il manque encore 3 pièces.
+17h00 — Le collaborateur repart avec son travail inachevé.
+
+Mardi. Même chose.
+Mercredi. Même chose.
+
+Ce n'est pas de la malchance.
+C'est un système.
+
+Vous reconnaissez ce lundi ?
+
+——
+IMAGE NANO BANANA :
+"Weekly calendar loop. Same stressed icon figure appearing Mon-Fri in a repeating cycle with subtle arrow loop. Dark navy background, white grid. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 18 🔥 CHIFFRE CHOC
+══════════════════════════════════════
+
+25 200€.
+
+C'est ce que coûte l'onboarding chaotique
+dans un cabinet avec 10 nouveaux clients par mois.
+
+Par an.
+En relances.
+En heures non facturables.
+
+Personne ne le calcule.
+Parce que c'est invisible dans le quotidien.
+
+Quel est votre chiffre ?
+
+——
+IMAGE NANO BANANA :
+"Massive bold number '25 200€' centered in white on dark navy #0A0E4A. Subtitle below: 'par an. En relances invisibles.' Zero decoration, maximum impact. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 19 🔥 COMPARAISON
+══════════════════════════════════════
+
+Deux cabinets. Même taille. Même nombre de clients.
+
+Cabinet A :
+Relances manuelles. Dossiers à J+30. Equipe à 20h.
+
+Cabinet B :
+Relances automatiques. Dossiers à J+10. Equipe à 17h30.
+
+La différence ?
+Pas le talent. Pas le budget.
+L'architecture des processus.
+
+Vous êtes plutôt A ou B en ce moment ?
+
+——
+IMAGE NANO BANANA :
+"Two columns A vs B. Column A: dark chaotic icons in red tones. Column B: bright organized icons in blue/green. Dark navy background. Bold A vs B header. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 20 🔥 VÉRITÉ CHOC
+══════════════════════════════════════
+
+La vérité sur les relances en cabinet.
+
+Vous ne relancez pas parce que vous aimez ça.
+Vous relancez parce que le système ne le fait pas à votre place.
+
+Chaque relance = 7 minutes.
+100 relances par mois = 11 heures perdues.
+
+11 heures par mois.
+À rappeler aux clients ce qu'ils savent déjà.
+
+L'IA ne supprime pas les relances.
+Elle les rend invisibles.
+
+Ça vous parle ?
+
+——
+IMAGE NANO BANANA :
+"Bold typography. Large text: '11 heures par mois. À rappeler ce qu'ils savent déjà.' Dark navy background, electric blue highlight on '11 heures'. Clean, provocative. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 21 🔥 DÉMYSTIFICATION
+══════════════════════════════════════
+
+L'IA en cabinet. Ce que c'est vraiment.
+
+Ce n'est PAS :
+❌ Un robot qui remplace vos équipes
+❌ Un projet à 50 000€
+❌ 6 mois de mise en place
+❌ Réservé aux grands cabinets
+
+Ce que c'est :
+✅ Un email de relance envoyé automatiquement à 8h
+✅ Un dossier complet en 7 jours au lieu de 30
+✅ Vos collabs qui finissent à 17h30
+✅ Vous qui pilotez au lieu de subir
+
+Basique. Mesurable. Immédiat.
+
+Qu'est-ce qui vous semblait le plus compliqué avant de lire ça ?
+
+——
+IMAGE NANO BANANA :
+"Two-column myth vs reality table. Left: red X list 'CE QUE CE N'EST PAS'. Right: green checkmark list 'CE QUE C'EST'. Dark navy background, red and green accents. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 22 🔥 CITATION TERRAIN
+══════════════════════════════════════
+
+« On n'a pas recruté.
+On a juste arrêté de perdre du temps. »
+
+Un associé de cabinet. 2 mois après avoir automatisé ses relances TVA.
+
+Pas de nouveau collaborateur.
+Pas d'investissement massif.
+Juste : les relances arrivent seules.
+
+Ça prend 2 à 3h à mettre en place.
+Une fois. C'est tout.
+
+Qu'est-ce qui vous retient ?
+
+——
+IMAGE NANO BANANA :
+"Quote card. Large electric blue quotation marks on dark navy. White italic quote text centered. Clean elegant design. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 23 🔥 VISION COURTE
+══════════════════════════════════════
+
+Dans 5 ans, le comptable ne sera plus un saisisseur.
+Il sera un stratège.
+
+Collecte des données : automatique.
+Rapprochements : faits par l'IA.
+Relances : envoyées sans intervention humaine.
+Alertes : générées avant que le problème arrive.
+
+Ce qui restera humain :
+Analyser. Conseiller. Anticiper. Accompagner.
+
+C'est déjà en train de se passer.
+Dans les cabinets qui bougent maintenant.
+
+Vous le voyez comment, le comptable de demain ?
+
+——
+IMAGE NANO BANANA :
+"Split timeline. Left 'Aujourd'hui': accountant with manual tasks, desaturated. Right 'Demain': clean digital interface and charts, vibrant blue. Arrow center. Wide 16:9 1200x675px."
+══════════════════════════════════════
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BLOC D — 7 POSTS WORKFLOWS & PACKS CADEAUX
+Ressources premium liées aux solutions MNA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+══════════════════════════════════════
+POST 24 🎁 WORKFLOW OFFERT
+Mot-clé : AUTOMATISE
+Ressource : Workflow onboarding automatique (n8n)
+══════════════════════════════════════
+
+Ce workflow fait 3 choses.
+
+1. Il détecte quand un nouveau client signe.
+2. Il envoie l'email d'accueil avec checklist personnalisée.
+3. Il relance automatiquement jusqu'à dossier complet.
+
+Résultat : dossier complet en 7 jours. Au lieu de 30.
+Sans que vous ayez levé le petit doigt.
+
+Outil : n8n + Gmail + Google Sheets
+Coût : 0€
+
+Commentez AUTOMATISE 👇
+Je vous envoie le schéma complet + les instructions.
+
+——
+IMAGE NANO BANANA :
+"Three-step workflow diagram. Box 1: signature icon. Arrow. Box 2: email icon. Arrow. Box 3: green checkmark. Dark navy, electric blue arrows, white labels. Gold 'GRATUIT' badge. Wide 16:9 1200x675px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 25 🎁 WORKFLOW OFFERT
+Mot-clé : ZÉRO
+Ressource : Workflow relances TVA automatiques (n8n)
+══════════════════════════════════════
+
+Cabinet de 30 clients TVA.
+120 relances manuelles par mois.
+
+Après :
+12 relances manuelles. Maximum.
+Uniquement les cas critiques.
+
+Les 108 autres ? Automatiques. Dans votre ton. Au bon moment.
+
+Commentez ZÉRO 👇
+Je vous explique le workflow en 5 étapes + je vous l'envoie.
+
+——
+IMAGE NANO BANANA :
+"Dramatic number comparison. Large '120' with red X fading to '12' in electric blue with checkmark. Dark navy background. Maximum visual contrast. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 26 🎁 WORKFLOW OFFERT
+Mot-clé : DASHBOARD
+Ressource : Template dashboard temps réel (Google Sheets + n8n)
+══════════════════════════════════════
+
+Lundi matin.
+Vous ouvrez votre dashboard.
+
+🟢 22 dossiers complets
+🟡 5 en cours
+🔴 3 critiques
+
+Vous gérez les 3 rouges.
+Les 27 autres : le système s'en occupe.
+
+10 minutes. Cabinet piloté.
+
+Ce dashboard existe.
+1h30 de mise en place. 0€.
+
+Commentez DASHBOARD 👇
+Je vous envoie le template complet.
+
+——
+IMAGE NANO BANANA :
+"Dashboard mockup with client list and colored status dots. Mostly green, few yellow, very few red. Dark navy outer frame, clean white inner UI. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 27 🎁 5 ASTUCES PREMIUM
+Mot-clé : IA5
+Ressource : Guide 5 astuces ChatGPT avancées pour cabinet
+══════════════════════════════════════
+
+5 utilisations de l'IA que personne ne vous a montrées.
+Pas de code. Pas de budget.
+
+1. Générer une analyse de bilan en 30 secondes
+2. Transformer des chiffres en présentation client claire
+3. Détecter les incohérences dans un relevé bancaire
+4. Rédiger une réponse à un contrôle fiscal
+5. Former un nouveau collaborateur sur une procédure interne
+
+Chacune avec le prompt exact à copier dans ChatGPT.
+
+Commentez IA5 👇
+Je vous envoie le guide complet gratuitement.
+
+——
+IMAGE NANO BANANA :
+"Five numbered cards in diagonal layout. Each with a number and short title. Dark navy background, electric blue card borders, white text. Premium guide aesthetic. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 28 🎁 GUIDE OFFERT
+Mot-clé : DÉMARRER
+Ressource : Guide "3 premières étapes" pour commencer
+══════════════════════════════════════
+
+Vous voulez automatiser.
+Mais vous ne savez pas par où commencer.
+
+3 étapes. Dans l'ordre.
+
+Étape 1 — Identifiez votre plus grande perte de temps
+(Spoiler : c'est les relances dans 80% des cas)
+
+Étape 2 — Testez avec 5 clients seulement
+Pas 50. Mesurez avant / après.
+
+Étape 3 — Scalez sur tout le cabinet
+Quand vous avez la preuve.
+
+Simple. Rapide. Sans risque.
+
+Commentez DÉMARRER 👇
+Je vous envoie le guide complet avec exemples concrets.
+
+——
+IMAGE NANO BANANA :
+"Three-step staircase going upward. Steps labeled Étape 1, 2, 3. Small climbing figure. Dark navy background, progressive blue shades per step. Clean flat design. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 29 🎁 PACK COMPLET OFFERT
+Mot-clé : PACK
+Ressource : Pack 5 ressources groupées
+——Offre limitée à la semaine——
+══════════════════════════════════════
+
+Cette semaine je partage un pack gratuit.
+
+Il contient :
+→ 5 prompts ChatGPT pour comptables
+→ 1 tableau Excel suivi TVA automatique
+→ 3 modèles email de relance
+→ 1 checklist clôture en 10 points
+→ 1 guide de démarrage IA (3 étapes)
+
+Tout pour commencer à gagner du temps.
+Sans développeur. Sans budget.
+
+Commentez PACK 👇
+Je vous envoie les 5 ressources en DM.
+Offre valable jusqu'à vendredi.
+
+——
+IMAGE NANO BANANA :
+"Gift box opening with 5 floating document icons: Excel, Prompts, Emails, Checklist, Guide. Dark navy background, gold gift box, electric blue floating icons. Professional but inviting. Square 1080x1080px."
+══════════════════════════════════════
+
+
+══════════════════════════════════════
+POST 30 🔥 POST FINAL DE CYCLE
+(pas de cadeau — engagement pur)
+══════════════════════════════════════
+
+Ce que j'ai appris en travaillant avec des cabinets comptables.
+
+Les cabinets qui avancent le plus vite
+ne sont pas ceux qui ont le plus de budget.
+
+Ce sont ceux qui ont décidé d'essayer une chose.
+Une seule.
+Et de mesurer.
+
+Le premier workflow automatisé change tout.
+Pas parce qu'il fait gagner du temps.
+Parce qu'il prouve que c'est possible.
+
+Après ça, la question n'est plus :
+« Est-ce que ça marche ? »
+
+Elle devient :
+« Qu'est-ce qu'on automatise ensuite ? »
+
+Si vous deviez automatiser une chose dès demain...
+Ce serait laquelle ?
+
+👇 Je lis chaque commentaire.
+
+——
+IMAGE NANO BANANA :
+"Single large question mark in electric blue #2B2EFF on dark navy #0A0E4A. Below: 'Et si vous commenciez par une seule chose ?' in white. MNA logo small bottom right. Minimal, powerful. Square 1080x1080px."
+══════════════════════════════════════
+
+
+=======================================================
+TABLEAU RÉCAPITULATIF — 30 POSTS
+=======================================================
+
+N°  | BLOC | TYPE               | MOT-CLÉ     | CADEAU                              | SEM
+----|------|--------------------|-------------|-------------------------------------|----
+1   | A    | Challenge Excel    | RENTABILITÉ | Excel rentabilité client            | S1
+2   | A    | Challenge prompts  | PROMPTS     | 5 prompts ChatGPT                   | S1
+3   | A    | Challenge Excel    | ÉCHÉANCES   | Excel suivi échéances               | S1
+4   | A    | Challenge emails   | EMAIL       | 3 modèles email relance             | S2
+5   | A    | Challenge Excel    | TVA         | Excel calcul TVA auto               | S2
+6   | A    | Challenge PDF      | CONTRÔLE    | Checklist clôture 10 points         | S2
+7   | A    | Challenge astuces  | ASTUCES     | 5 astuces ChatGPT cabinet           | S3
+8   | A    | Challenge modèle   | MISSION     | Modèle lettre de mission            | S3
+9   | A    | Challenge Excel    | TRÉSORERIE  | Excel trésorerie 12 mois            | S3
+10  | A    | Challenge prompt   | RÉUNION     | Prompt CR réunion auto              | S4
+11  | B    | Sondage            | Voter       | Guide selon priorité choisie        | S1
+12  | B    | Sondage            | Voter       | Ressource selon niveau IA           | S2
+13  | B    | Sondage            | Voter       | Réponse DM selon frein              | S3
+14  | B    | Sondage            | Voter       | Astuce ciblée selon tâche           | S4
+15  | B    | Sondage            | Voter       | 3 astuces selon logiciel            | S5
+16  | B    | Sondage            | Voter       | Ressource dans format choisi        | S6
+17  | C    | Terrain            | —           | —                                   | S2
+18  | C    | Chiffre choc       | —           | —                                   | S2
+19  | C    | Comparaison A/B    | —           | —                                   | S3
+20  | C    | Vérité choc        | —           | —                                   | S3
+21  | C    | Démystification    | —           | —                                   | S4
+22  | C    | Citation terrain   | —           | —                                   | S4
+23  | C    | Vision métier      | —           | —                                   | S5
+24  | D    | Workflow offert    | AUTOMATISE  | Workflow onboarding n8n             | S4
+25  | D    | Workflow offert    | ZÉRO        | Workflow relances TVA n8n           | S5
+26  | D    | Workflow offert    | DASHBOARD   | Template dashboard                  | S5
+27  | D    | 5 astuces premium  | IA5         | Guide 5 astuces ChatGPT avancées    | S5
+28  | D    | Guide démarrage    | DÉMARRER    | Guide 3 étapes pour commencer       | S6
+29  | D    | Pack complet       | PACK        | 5 ressources groupées               | S6
+30  | C    | Vision finale      | —           | —                                   | S7
+
+TOTAL : 23 posts avec cadeau / 7 posts sans cadeau
+
+=======================================================
+RESSOURCES À CRÉER PAR KEVIN (priorité décroissante)
+=======================================================
+
+Ordre de création recommandé :
+
+1. PDF — 5 prompts ChatGPT prêts (15 min)
+2. PDF — 3 modèles email de relance (20 min)
+3. PDF — Checklist 10 points avant clôture (15 min)
+4. Excel — Calcul TVA mensuelle/trimestrielle (20 min)
+5. Excel — Rentabilité par client (20 min)
+6. PDF — 5 astuces ChatGPT avancées (20 min)
+7. Excel — Suivi échéances fiscales (25 min)
+8. Excel — Trésorerie 12 mois + graphique (25 min)
+9. Word — Modèle lettre de mission (25 min)
+10. PDF — Procédure CR réunion avec ChatGPT (15 min)
+11. PDF — Guide 3 premières étapes (20 min)
+12. Guide DM — Réponses personnalisées selon sondage (30 min)
+
+=======================================================
+RÈGLES D'OR
+=======================================================
+
+→ Post : maximum 12 lignes visibles avant "voir plus"
+→ Ligne 1 et 2 : arrêter le scroll (chiffre, vérité, question)
+→ Jamais de lien dans le post (pénalise la portée)
+→ Mot-clé en MAJUSCULES, simple, mémorisable
+→ Répondre aux commentaires dans les 2h (signal algo)
+→ Sponsoriser 24-48h max : 5-10€, objectif engagement
+→ Chaque commentaire = prospect à identifier en DM
+
+=======================================================
+CHARTE VISUELLE NANO BANANA
+=======================================================
+
+Fond :         #0A0E4A  (bleu nuit)
+Accent :       #2B2EFF  (bleu vif)
+Texte :        #FFFFFF  (blanc)
+Positif :      #44FF88  (vert)
+Négatif :      #FF4444  (rouge)
+Badge :        #C9A84C  (or)
+Format carré : 1080 × 1080 px
+Format large : 1200 × 675 px
+Logo MNA :     bas droite, toujours présent
+
+=======================================================
+FIN — MNA INTELLIGENT SYSTEM
+Intelligence · Innovation · Performance · Fiabilité
+=======================================================
